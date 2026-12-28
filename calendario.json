@@ -1,1683 +1,1683 @@
 [
- {
-  "data": "2026-11-01",
-  "hora": "19:00",
-  "formato": "Carrossel",
-  "tema": "Roupa com cheiro de guardado na chuva: 3 cuidados",
-  "objetivo": "Salvamentos",
-  "status": "Aprovado",
-  "precisa": "",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-01",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Como funciona a Clean em 3 passos: coleta, cuidado e entrega",
-  "objetivo": "Lembrete",
-  "status": "",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-02",
-  "hora": "08:00",
-  "formato": "Post único · feriado",
-  "tema": "Feriado de Finados: estamos funcionando para ajudar sua família na rotina",
-  "objetivo": "Aviso",
-  "status": "",
-  "precisa": "",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-02",
-  "hora": "19:00",
-  "formato": "Carrossel",
-  "tema": "Guia rápido: o que significam os símbolos da etiqueta",
-  "objetivo": "Salvamentos",
-  "status": "",
-  "precisa": "",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-02",
-  "hora": "12:00",
-  "formato": "Card de serviço · Edredom",
-  "tema": "Edredom higienizado: preço por tamanho, prazo de 2 a 3 dias e coleta grátis",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-02",
-  "hora": "12:00",
-  "formato": "Story · preço",
-  "tema": "Camisa social lavada e passada por R$ 15, no cabide (troca: o post exclusivo do Facebook do dia já é edredom)",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-03",
-  "hora": "12:00",
-  "formato": "Plano mensal",
-  "tema": "Mensal Limpo + Dobrado 80 peças (20 por semana): R$ 219,90/mês",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-03",
-  "hora": "19:00",
-  "formato": "Carrossel",
-  "tema": "Por que a toalha fica áspera (e como deixar macia de novo)",
-  "objetivo": "Salvamentos",
-  "status": "",
-  "precisa": "",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-03",
-  "hora": "10:00",
-  "formato": "Card de serviço · Pacote",
-  "tema": "Pacote Limpo + Dobrado: quanto custa, o que entra e como pedir",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-03",
-  "hora": "09:00",
-  "formato": "Story",
-  "tema": "Você sabia? Usamos amaciante Downy Lírios ou Brisa",
-  "objetivo": "Lembrete",
-  "status": "",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-04",
-  "hora": "19:00",
-  "formato": "Edredom · preços (arte BestContent)",
-  "tema": "Casa pronta para as visitas de fim de ano: edredom limpinho, fofo e cheiroso — Solteiro R$ 50 · Casal R$ 60 · Queen R$ 70 · King R$ 80 · 2 peças 5% off, 3 ou mais 10% off",
-  "objetivo": "WhatsApp",
-  "status": "Arte pronta (BestContent, aprovada 03/11)",
-  "precisa": "Imagem pronta: posts/2026-11-04/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-04",
-  "hora": "12:00",
-  "formato": "Card de serviço · Plano mensal",
-  "tema": "Plano mensal da semana: valor, quantidade de peças e edredom grátis na assinatura",
-  "objetivo": "WhatsApp",
-  "status": "Arte pronta (BestContent, 03/11)",
-  "precisa": "Imagem pronta: posts/2026-11-04/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-04",
-  "hora": "12:00",
-  "formato": "Story · preço",
-  "tema": "Pacote Limpo + Dobrado 20 peças por R$ 69,90 · fica pronto no mesmo dia (entrega na próxima rota ou retirada na Clean no mesmo dia)",
-  "objetivo": "WhatsApp",
-  "status": "Arte pronta (BestContent, 03/11)",
-  "precisa": "Imagem pronta: posts/2026-11-04/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-05",
-  "hora": "12:00",
-  "formato": "Plano mensal",
-  "tema": "Mensal Limpo + Dobrado 100 peças (25 por semana): R$ 249,90/mês · o mais escolhido",
-  "objetivo": "WhatsApp",
-  "status": "Arte pronta (BestContent, 04/11)",
-  "precisa": "Imagem pronta: posts/2026-11-05/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-05",
-  "hora": "19:00",
-  "formato": "Post único · PJ",
-  "tema": "Anfitriões de Airbnb: enxoval impecável para a temporada de fim de ano",
-  "objetivo": "Contato B2B",
-  "status": "Arte pronta (BestContent, 04/11)",
-  "precisa": "Imagem pronta: posts/2026-11-05/feed2.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-05",
-  "hora": "10:00",
-  "formato": "Pergunta · engajamento",
-  "tema": "Pergunta para GV: qual roupa mais dá trabalho de lavar na sua casa? (responder todos os comentários)",
-  "objetivo": "Comentários",
-  "status": "Arte pronta (BestContent, 04/11)",
-  "precisa": "Imagem pronta: posts/2026-11-05/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-05",
-  "hora": "09:00",
-  "formato": "Story · preço (arte BestContent)",
-  "tema": "Formaturas, casamentos e festas: terno e vestido impecáveis — Blazer R$ 50 · Terno 2 peças R$ 70 · Terno completo R$ 80 · Vestido de festa a partir de R$ 80 · Vestido de noiva a partir de R$ 350",
-  "objetivo": "WhatsApp",
-  "status": "Arte pronta (BestContent, aprovada 03/11)",
-  "precisa": "Imagem pronta: posts/2026-11-05/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-06",
-  "hora": "19:00",
-  "formato": "Post único · ternos e vestidos (arte BestContent)",
-  "tema": "Formaturas, casamentos e festas: seu terno e seu vestido impecáveis para o grande dia — Blazer R$ 50 · Terno 2 peças R$ 70 · Terno completo R$ 80 · Vestido de festa a partir de R$ 80 · Vestido de noiva a partir de R$ 350 · higienizados, passados e entregues no cabide",
-  "objetivo": "WhatsApp",
-  "status": "Arte pronta (BestContent, aprovada 03/11)",
-  "precisa": "Imagem pronta: posts/2026-11-06/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-06",
-  "hora": "12:00",
-  "formato": "Card de serviço · PJ",
-  "tema": "Para empresas em GV: Airbnb, restaurantes, salões e uniformes com coleta programada (WhatsApp empresas)",
-  "objetivo": "WhatsApp PJ",
-  "status": "Arte pronta (BestContent, 05/11)",
-  "precisa": "Imagem pronta: posts/2026-11-06/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-06",
-  "hora": "12:00",
-  "formato": "Story · preço",
-  "tema": "Plano mensal Limpo + Dobrado 100 peças: R$ 249,90/mês",
-  "objetivo": "WhatsApp",
-  "status": "Arte pronta (BestContent, 05/11) — aprovada pelo dono como está; publicação agendada",
-  "precisa": "Imagem pronta: posts/2026-11-06/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-07",
-  "hora": "10:00",
-  "formato": "Pacote avulso",
-  "tema": "Limpo + Dobrado 20 peças por R$ 69,90, sem mensalidade",
-  "objetivo": "WhatsApp",
-  "status": "Prompt enviado ao dono (05/11); legendas prontas aguardando aprovação",
-  "precisa": "Imagem BestContent: posts/2026-11-07/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-07",
-  "hora": "12:00",
-  "formato": "Post único",
-  "tema": "Como funciona: chama no WhatsApp, a gente coleta, cuida e entrega em 2 a 3 dias",
-  "objetivo": "WhatsApp",
-  "status": "Prompt enviado ao dono (05/11); legendas prontas aguardando aprovação",
-  "precisa": "Imagem BestContent: posts/2026-11-07/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-07",
-  "hora": "19:00",
-  "formato": "Story · preço (arte BestContent)",
-  "tema": "Casa pronta para as visitas de fim de ano: edredom Solteiro R$ 50 · Casal R$ 60 · Queen R$ 70 · King R$ 80 · 2 peças 5% off, 3 ou mais 10% off",
-  "objetivo": "WhatsApp",
-  "status": "Arte pronta (BestContent, aprovada 03/11)",
-  "precisa": "Imagem pronta: posts/2026-11-07/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-08",
-  "hora": "19:00",
-  "formato": "Carrossel",
-  "tema": "De quanto em quanto tempo lavar lençol, fronha, toalha e edredom",
-  "objetivo": "Salvamentos",
-  "status": "Aprovado pelo dono (07/11); agendado",
-  "precisa": "Imagem pronta: posts/2026-11-08/feed1.jpg, feed2.jpg, feed3.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-08",
-  "hora": "12:00",
-  "formato": "Dica · salvar",
-  "tema": "Dica de cuidado com roupa para salvar e compartilhar (tema diferente do feed do dia)",
-  "objetivo": "Compartilhamentos",
-  "status": "Aprovado pelo dono (07/11); agendado",
-  "precisa": "Imagem pronta: posts/2026-11-08/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-08",
-  "hora": "12:00",
-  "formato": "Story · preço",
-  "tema": "Plano de Passadoria 60 peças: R$ 199,90/mês · você lava, a Clean passa",
-  "objetivo": "WhatsApp",
-  "status": "Aprovado pelo dono (07/11); agendado",
-  "precisa": "Imagem pronta: posts/2026-11-08/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-09",
-  "hora": "12:00",
-  "formato": "Plano mensal",
-  "tema": "Mensal Limpo + Dobrado 120 peças (30 por semana): R$ 289,90/mês",
-  "objetivo": "WhatsApp",
-  "status": "Aprovado pelo dono (08/11); publicação agendada",
-  "precisa": "Imagem pronta (Canva, logo oficial, aprovada 08/11): posts/2026-11-09/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-09",
-  "hora": "19:00",
-  "formato": "Card de serviço · Edredom",
-  "tema": "Edredom higienizado: preço por tamanho, prazo de 2 a 3 dias e coleta grátis",
-  "objetivo": "WhatsApp",
-  "status": "Aprovado pelo dono (08/11); publicação agendada",
-  "precisa": "Imagem pronta (Canva, logo oficial, aprovada 08/11): posts/2026-11-09/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-09",
-  "hora": "19:00",
-  "formato": "Story",
-  "tema": "Enquete: você prefere roupa dobrada ou passada?",
-  "objetivo": "Interação",
-  "status": "Aprovado pelo dono (08/11); publicação agendada",
-  "precisa": "Imagem pronta (Canva, logo oficial, aprovada 08/11): posts/2026-11-09/story.jpg · adicionar o adesivo de enquete no app",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-10",
-  "hora": "12:00",
-  "formato": "Plano mensal",
-  "tema": "Mensal Limpo + Passado 80 peças (20 por semana): R$ 319,90/mês",
-  "objetivo": "WhatsApp",
-  "status": "Aprovado (imagem 08/11, legendas 09/11); publicação agendada",
-  "precisa": "Imagem pronta (Canva, logo oficial, aprovada 08/11): posts/2026-11-10/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-10",
-  "hora": "19:00",
-  "formato": "Carrossel",
-  "tema": "Calor em GV: roupa de academia com cheiro mesmo depois de lavar",
-  "objetivo": "Salvamentos",
-  "status": "Aprovado (imagem 08/11, legendas 09/11); publicação agendada",
-  "precisa": "Imagem pronta (Canva, logo oficial, aprovada 08/11): posts/2026-11-10/feed2-1.jpg, feed2-2.jpg, feed2-3.jpg (carrossel)",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-10",
-  "hora": "10:00",
-  "formato": "Card de serviço · Pacote",
-  "tema": "Pacote Limpo + Dobrado: quanto custa, o que entra e como pedir",
-  "objetivo": "WhatsApp",
-  "status": "Aprovado (imagem 08/11, legendas 09/11); publicação agendada",
-  "precisa": "Imagem pronta (Canva, logo oficial, aprovada 08/11): posts/2026-11-10/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-10",
-  "hora": "09:00",
-  "formato": "Story · preço",
-  "tema": "Camisa social lavada e passada no cabide por R$ 15",
-  "objetivo": "WhatsApp",
-  "status": "Aprovado (imagem 08/11, legendas 09/11); publicação agendada",
-  "precisa": "Imagem pronta (Canva, logo oficial, aprovada 08/11): posts/2026-11-10/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-11",
-  "hora": "12:00",
-  "formato": "Edredom · desconto",
-  "tema": "Mande 2 edredons e ganhe 5% de desconto; 3 ou mais, 10%",
-  "objetivo": "WhatsApp",
-  "status": "Aprovado (imagem 09/11, legendas 10/11); publicação agendada",
-  "precisa": "Imagem pronta (Canva, logo oficial, aprovada 09/11): posts/2026-11-11/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-11",
-  "hora": "19:00",
-  "formato": "Card de serviço · Plano mensal",
-  "tema": "Plano mensal da semana: valor, quantidade de peças e edredom grátis na assinatura",
-  "objetivo": "WhatsApp",
-  "status": "Aprovado (imagem 09/11, legendas 10/11); publicação agendada",
-  "precisa": "Imagem pronta (Canva, logo oficial, aprovada 09/11): posts/2026-11-11/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-11",
-  "hora": "19:00",
-  "formato": "Story",
-  "tema": "Dica: jeans dura mais lavado do avesso e em água fria",
-  "objetivo": "Lembrete",
-  "status": "Aprovado (imagem 09/11, legendas 10/11); publicação agendada",
-  "precisa": "Imagem pronta (Canva, logo oficial, aprovada 09/11): posts/2026-11-11/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-12",
-  "hora": "12:00",
-  "formato": "Plano mensal",
-  "tema": "Mensal Limpo + Passado 100 peças (25 por semana): R$ 379,90/mês · o mais escolhido",
-  "objetivo": "WhatsApp",
-  "status": "Imagem aprovada pelo dono (10/11); legendas prontas (11/11), aguardando aprovação",
-  "precisa": "Imagem pronta (Canva, logo oficial, aprovada 10/11): posts/2026-11-12/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-12",
-  "hora": "19:00",
-  "formato": "Post único",
-  "tema": "Formaturas e casamentos: terno R$ 70 · terno completo R$ 80, no cabide",
-  "objetivo": "WhatsApp",
-  "status": "Imagem aprovada pelo dono (10/11); legendas prontas (11/11), aguardando aprovação",
-  "precisa": "Imagem pronta (Canva, logo oficial, aprovada 10/11): posts/2026-11-12/feed2.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-12",
-  "hora": "10:00",
-  "formato": "Pergunta · engajamento",
-  "tema": "Pergunta para GV: qual roupa mais dá trabalho de lavar na sua casa? (responder todos os comentários)",
-  "objetivo": "Comentários",
-  "status": "Imagem aprovada pelo dono (10/11); legendas prontas (11/11), aguardando aprovação",
-  "precisa": "Imagem pronta (Canva, logo oficial, aprovada 10/11): posts/2026-11-12/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-12",
-  "hora": "09:00",
-  "formato": "Story · preço",
-  "tema": "Pacote Limpo + Dobrado 30 peças por R$ 89,90",
-  "objetivo": "WhatsApp",
-  "status": "Imagem aprovada pelo dono (10/11); legendas prontas (11/11), aguardando aprovação",
-  "precisa": "Imagem pronta (Canva, logo oficial, aprovada 10/11): posts/2026-11-12/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-13",
-  "hora": "12:00",
-  "formato": "Pacote avulso",
-  "tema": "Limpo + Dobrado 30 peças por R$ 89,90 · o mais escolhido",
-  "objetivo": "WhatsApp",
-  "status": "Publicado (IG 18062325695661065; FB 109109548529077_1110483958411067; Google com foto)",
-  "precisa": "Imagem pronta: posts/2026-11-13/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-13",
-  "hora": "19:00",
-  "formato": "Card de serviço · PJ",
-  "tema": "Para empresas em GV: Airbnb, restaurantes, salões e uniformes com coleta programada (WhatsApp empresas)",
-  "objetivo": "WhatsApp PJ",
-  "status": "Publicado (FB 109109548529077_1110773665048763)",
-  "precisa": "Imagem pronta: posts/2026-11-13/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-13",
-  "hora": "19:00",
-  "formato": "Story",
-  "tema": "Mito ou verdade: água quente tira qualquer mancha? (MITO: em sangue, leite e ovo fixa a sujeira; começar com água fria)",
-  "objetivo": "Interação",
-  "status": "Publicado (IG 18130589194636466)",
-  "precisa": "Imagem pronta: posts/2026-11-13/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-14",
-  "hora": "10:00",
-  "formato": "Edredom · preços",
-  "tema": "Verão chegando: higienize antes de guardar. Mantas, colchas e cobertores de R$ 40 a R$ 70",
-  "objetivo": "WhatsApp",
-  "status": "Publicado 14/11 ~10:35 (IG 17919540585538790, FB 109109548529077_1111453741647422, Google)",
-  "precisa": "Imagem pronta: posts/2026-11-14/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-14",
-  "hora": "12:00",
-  "formato": "Post único",
-  "tema": "Como funciona: chama no WhatsApp, a gente coleta, cuida e entrega em 2 a 3 dias",
-  "objetivo": "WhatsApp",
-  "status": "Publicado 14/11 12:00 (FB 109109548529077_1111528161639980)",
-  "precisa": "Imagem pronta: posts/2026-11-14/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-14",
-  "hora": "19:00",
-  "formato": "Story · preço",
-  "tema": "Plano de Passadoria 70 peças: R$ 219,90/mês",
-  "objetivo": "WhatsApp",
-  "status": "Publicado 14/11 19:00 (IG story 18170692696480701)",
-  "precisa": "Imagem pronta: posts/2026-11-14/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-15",
-  "hora": "19:00",
-  "formato": "Post interativo",
-  "tema": "Qual tarefa de casa você mais adia? (enquete nos comentários)",
-  "objetivo": "Comentários",
-  "status": "Publicado 15/11 19:00 (IG 18647874013040976, FB 109109548529077_1112769541515842, Google)",
-  "precisa": "Imagem pronta: posts/2026-11-15/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-15",
-  "hora": "12:00",
-  "formato": "Dica · salvar",
-  "tema": "Dica de cuidado com roupa para salvar e compartilhar (tema diferente do feed do dia)",
-  "objetivo": "Compartilhamentos",
-  "status": "Publicado 15/11 12:00 (FB 109109548529077_1112482611544535)",
-  "precisa": "Imagem pronta: posts/2026-11-15/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-15",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Enquete: quantas peças sua casa lava por semana?",
-  "objetivo": "Interação",
-  "status": "Publicado 15/11 12:00 (IG story 17905087314372112) · adesivo de enquete pelo app",
-  "precisa": "Imagem pronta: posts/2026-11-15/story.jpg · adicionar o adesivo de enquete no app",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-16",
-  "hora": "08:00",
-  "formato": "Plano mensal",
-  "tema": "Mensal Limpo + Passado 120 peças (30 por semana): R$ 439,90/mês",
-  "objetivo": "WhatsApp",
-  "status": "Publicado 16/11 08:00 (IG 17937923541409157, FB 109109548529077_1113245751468221, Google)",
-  "precisa": "Imagem pronta: posts/2026-11-16/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-16",
-  "hora": "12:00",
-  "formato": "Card de serviço · Edredom",
-  "tema": "Edredom higienizado: preço por tamanho, prazo de 2 a 3 dias e coleta grátis",
-  "objetivo": "WhatsApp",
-  "status": "Publicado 16/11 12:00 (FB 109109548529077_1113436888115774)",
-  "precisa": "Imagem pronta: posts/2026-11-16/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-16",
-  "hora": "19:00",
-  "formato": "Story · preço",
-  "tema": "Edredom solteiro por R$ 50: o quarto das crianças também merece",
-  "objetivo": "WhatsApp",
-  "status": "Publicado 16/11 19:00 (IG story 18119275745024163)",
-  "precisa": "Imagem pronta: posts/2026-11-16/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-17",
-  "hora": "19:00",
-  "formato": "Plano mensal",
-  "tema": "Passadoria 60 peças (15 por semana): R$ 199,90/mês · você lava, a Clean passa",
-  "objetivo": "WhatsApp",
-  "status": "Publicado 17/11 19:00 (IG 18252190990311128, FB 109109548529077_1114670641325732, Google)",
-  "precisa": "Imagem pronta: posts/2026-11-17/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-17",
-  "hora": "12:00",
-  "formato": "Card de serviço · Pacote",
-  "tema": "Pacote Limpo + Dobrado: quanto custa, o que entra e como pedir",
-  "objetivo": "WhatsApp",
-  "status": "Publicado 17/11 12:00 (FB 109109548529077_1114383408021122)",
-  "precisa": "Imagem pronta: posts/2026-11-17/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-17",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Diferencial: sua roupa é lavada separada, nunca misturada",
-  "objetivo": "Lembrete",
-  "status": "Publicado 17/11 12:00 (IG story 18099378551661505)",
-  "precisa": "Imagem pronta: posts/2026-11-17/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-18",
-  "hora": "08:00",
-  "formato": "Edredom",
-  "tema": "Ácaros e noite mal dormida: edredom higienizado a partir de R$ 50",
-  "objetivo": "WhatsApp",
-  "status": "Publicado 18/11 08:55",
-  "precisa": "Imagem pronta: posts/2026-11-18/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-18",
-  "hora": "12:00",
-  "formato": "Card de serviço · Plano mensal",
-  "tema": "Plano mensal da semana: valor, quantidade de peças e edredom grátis na assinatura",
-  "objetivo": "WhatsApp",
-  "status": "Aprovado pelo dono (17/11); publicação agendada",
-  "precisa": "Imagem pronta: posts/2026-11-18/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-18",
-  "hora": "19:00",
-  "formato": "Story · preço",
-  "tema": "Pacote Limpo + Passado 30 peças por R$ 144,90",
-  "objetivo": "WhatsApp",
-  "status": "Aprovado pelo dono (17/11); publicação agendada",
-  "precisa": "Imagem pronta: posts/2026-11-18/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-19",
-  "hora": "19:00",
-  "formato": "Pacote avulso",
-  "tema": "Limpo + Dobrado 40 peças por R$ 109,90",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-19",
-  "hora": "12:00",
-  "formato": "Pergunta · engajamento",
-  "tema": "Pergunta para GV: qual roupa mais dá trabalho de lavar na sua casa? (responder todos os comentários)",
-  "objetivo": "Comentários",
-  "status": "",
-  "precisa": "",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-19",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Quiz: o que significa o triângulo na etiqueta?",
-  "objetivo": "Interação",
-  "status": "",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-20",
-  "hora": "08:00",
-  "formato": "Post único · feriado",
-  "tema": "Feriado de Consciência Negra: estamos funcionando para ajudar sua família na rotina",
-  "objetivo": "Aviso",
-  "status": "Publicado 20/11 10:19 (IG+FB) · Google 20/11 10:23 (em análise)",
-  "precisa": "Imagem pronta: posts/2026-11-20/feed1.jpg",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-20",
-  "hora": "12:00",
-  "formato": "Post único · feriado",
-  "tema": "Consciência Negra: estamos abertos e com coleta normal (versão Facebook do aviso)",
-  "objetivo": "Aviso",
-  "status": "Não publicado — agendamento com arte errada apagado a pedido do dono (20/11)",
-  "precisa": "Imagem pronta: posts/2026-11-20/fb-extra.jpg",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-20",
-  "hora": "19:00",
-  "formato": "Story · preço",
-  "tema": "Pacote 20 peças L+D de R$ 69,90 por R$ 59,90 (só até 30/11)",
-  "objetivo": "WhatsApp",
-  "status": "Não publicado — dono pausou em 20/11 (retomar no dia seguinte)",
-  "precisa": "Imagem pronta: posts/2026-11-20/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-21",
-  "hora": "10:00",
-  "formato": "Plano mensal",
-  "tema": "Passadoria 70 peças: R$ 219,90/mês",
-  "objetivo": "WhatsApp",
-  "status": "Aprovado pelo dono (19/11); publicação automática pela API 21/11 10:00",
-  "precisa": "Imagem pronta: posts/2026-11-21/feed1.jpg",
-  "tipo": "post",
-  "api": "aprovado"
- },
- {
-  "data": "2026-11-21",
-  "hora": "12:00",
-  "formato": "Post único",
-  "tema": "Como funciona: chama no WhatsApp, a gente coleta, cuida e entrega em 2 a 3 dias",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-21",
-  "hora": "19:00",
-  "formato": "Story",
-  "tema": "Contagem regressiva: Black Friday Clean vem aí",
-  "objetivo": "Lembrete",
-  "status": "",
-  "precisa": "Adicionar o adesivo no app antes de publicar",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-22",
-  "hora": "19:00",
-  "formato": "Post único",
-  "tema": "Vem aí a Black Friday Clean (aviso)",
-  "objetivo": "Expectativa",
-  "status": "",
-  "precisa": "Definir a oferta de Black Friday",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-22",
-  "hora": "12:00",
-  "formato": "Dica · salvar",
-  "tema": "Dica de cuidado com roupa para salvar e compartilhar (tema diferente do feed do dia)",
-  "objetivo": "Compartilhamentos",
-  "status": "",
-  "precisa": "",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-22",
-  "hora": "12:00",
-  "formato": "Story · preço",
-  "tema": "Festas de fim de ano: vestido de festa a partir de R$ 80",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-23",
-  "hora": "melhor",
-  "formato": "Plano mensal",
-  "tema": "Família grande? Plano mensal de até 240 peças por mês",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-23",
-  "hora": "oposto",
-  "formato": "Card de serviço · Edredom",
-  "tema": "Edredom higienizado: preço por tamanho, prazo de 2 a 3 dias e coleta grátis",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-23",
-  "hora": "oposto",
-  "formato": "Story",
-  "tema": "Enquete: qual peça você mais gostaria de mandar para a lavanderia?",
-  "objetivo": "Interação",
-  "status": "",
-  "precisa": "Adicionar o adesivo no app antes de publicar",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-24",
-  "hora": "melhor",
-  "formato": "Post único",
-  "tema": "Black Friday Clean: a oferta",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "Oferta definida",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-24",
-  "hora": "oposto",
-  "formato": "Card de serviço · Pacote",
-  "tema": "Pacote Limpo + Dobrado: quanto custa, o que entra e como pedir",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-24",
-  "hora": "oposto",
-  "formato": "Story · preço",
-  "tema": "Plano mensal Limpo + Dobrado 80 peças: R$ 219,90/mês",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-25",
-  "hora": "melhor",
-  "formato": "Edredom · preços",
-  "tema": "Visitas de fim de ano: edredons a partir de R$ 50 e pillow top a partir de R$ 100",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-25",
-  "hora": "oposto",
-  "formato": "Card de serviço · Plano mensal",
-  "tema": "Plano mensal da semana: valor, quantidade de peças e edredom grátis na assinatura",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-25",
-  "hora": "oposto",
-  "formato": "Story",
-  "tema": "Verdadeiro ou falso: amaciante demais deixa a toalha menos absorvente?",
-  "objetivo": "Interação",
-  "status": "",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-26",
-  "hora": "melhor",
-  "formato": "Pacote avulso",
-  "tema": "Limpo + Passado: 20 peças R$ 109,90 · 30 peças R$ 144,90 · 40 peças R$ 169,90",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-26",
-  "hora": "oposto",
-  "formato": "Pergunta · engajamento",
-  "tema": "Pergunta para GV: qual roupa mais dá trabalho de lavar na sua casa? (responder todos os comentários)",
-  "objetivo": "Comentários",
-  "status": "",
-  "precisa": "",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-26",
-  "hora": "oposto",
-  "formato": "Story · preço",
-  "tema": "Mantas, colchas e cobertores a partir de R$ 40",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-27",
-  "hora": "melhor",
-  "formato": "Post único",
-  "tema": "É hoje: Black Friday Clean",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "Oferta definida",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-27",
-  "hora": "oposto",
-  "formato": "Card de serviço · Black Friday",
-  "tema": "Black Friday Clean: oferta do dia em destaque para quem ainda não conhece a Clean",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-27",
-  "hora": "oposto",
-  "formato": "Story",
-  "tema": "O que os clientes dizem (outra avaliação real do Google)",
-  "objetivo": "Lembrete",
-  "status": "",
-  "precisa": "Escolher outra avaliação real do Google",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-28",
-  "hora": "10:00",
-  "formato": "Edredom · antes e depois",
-  "tema": "Mais um edredom renovado na Clean",
-  "objetivo": "Alcance",
-  "status": "",
-  "precisa": "Fotos de antes e depois de outro edredom",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-28",
-  "hora": "12:00",
-  "formato": "Post único",
-  "tema": "Como funciona: chama no WhatsApp, a gente coleta, cuida e entrega em 2 a 3 dias",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-28",
-  "hora": "19:00",
-  "formato": "Story · preço",
-  "tema": "Pacote de 10 camisas sociais por R$ 134,90",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-29",
-  "hora": "19:00",
-  "formato": "Pacote avulso",
-  "tema": "Camisas sociais no cabide: 5 por R$ 69,90 · 10 por R$ 134,90 · 15 por R$ 194,90",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-29",
-  "hora": "12:00",
-  "formato": "Dica · salvar",
-  "tema": "Dica de cuidado com roupa para salvar e compartilhar (tema diferente do feed do dia)",
-  "objetivo": "Compartilhamentos",
-  "status": "",
-  "precisa": "",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-29",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Dica: 3 cuidados para a roupa preta não desbotar",
-  "objetivo": "Lembrete",
-  "status": "",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-30",
-  "hora": "melhor",
-  "formato": "Plano mensal",
-  "tema": "Dezembro sem pilha de roupa: planos de 80 a 240 peças, do solteiro à família grande",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "post"
- },
- {
-  "data": "2026-11-30",
-  "hora": "oposto",
-  "formato": "Card de serviço · Edredom",
-  "tema": "Edredom higienizado: preço por tamanho, prazo de 2 a 3 dias e coleta grátis",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "facebook"
- },
- {
-  "data": "2026-11-30",
-  "hora": "oposto",
-  "formato": "Story · preço",
-  "tema": "Edredom limpinho para o Natal: casal R$ 60, 3 ou mais com 10% off",
-  "objetivo": "WhatsApp",
-  "status": "",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "pendente",
-  "hora": "19:00",
-  "formato": "Edredom · antes e depois",
-  "tema": "Edredom encardido x higienizado na Clean",
-  "objetivo": "Alcance",
-  "status": "Reagendar — saiu de 2026-11-04 19:00 em 03/11 para entrar arte BestContent",
-  "precisa": "Fotos de antes e depois de um edredom",
-  "tipo": "post"
- },
- {
-  "data": "pendente",
-  "hora": "09:00",
-  "formato": "Story",
-  "tema": "Coleta e entrega grátis em toda Governador Valadares",
-  "objetivo": "Lembrete",
-  "status": "Reagendar — saiu de 2026-11-05 09:00 em 03/11 para entrar arte BestContent",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "pendente",
-  "hora": "19:00",
-  "formato": "Story",
-  "tema": "Horário de funcionamento: segunda a sábado, inclusive feriados",
-  "objetivo": "Lembrete",
-  "status": "Reagendar — saiu de 2026-11-07 19:00 em 03/11 para entrar arte BestContent",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2026-11-14",
-  "hora": "12:00",
-  "formato": "Reels",
-  "tema": "Pacote 20 peças L+D de R$ 69,90 por R$ 59,90 (storytelling)",
-  "objetivo": "WhatsApp",
-  "status": "Publicado (14/11 12:00)",
-  "precisa": "Vídeo pronto: anuncios/2026-11-12-reestruturacao/videos/pacotes-storytelling.mp4 · legenda anuncios/2026-11-12-reestruturacao/videos/legenda-pacotes-storytelling.txt",
-  "tipo": "reels"
- },
- {
-  "data": "2026-11-16",
-  "hora": "12:00",
-  "formato": "Reels",
-  "tema": "Edredom R$ 10 OFF (storytelling)",
-  "objetivo": "WhatsApp",
-  "status": "Publicado 16/11 12:00 (IG 18184448014437179)",
-  "precisa": "Vídeo pronto: anuncios/2026-11-12-reestruturacao/videos/edredom-storytelling.mp4 · legenda anuncios/2026-11-12-reestruturacao/videos/legenda-edredom-storytelling.txt",
-  "tipo": "reels"
- },
- {
-  "data": "2026-11-18",
-  "hora": "12:00",
-  "formato": "Reels",
-  "tema": "Pacote 20 peças L+D de R$ 69,90 por R$ 59,90 (cortes rápidos)",
-  "objetivo": "WhatsApp",
-  "status": "Publicado 18/11 13:04",
-  "precisa": "Vídeo pronto: anuncios/2026-11-12-reestruturacao/videos/pacotes-cortes-rapidos.mp4 · legenda anuncios/2026-11-12-reestruturacao/videos/legenda-pacotes-cortes-rapidos.txt",
-  "tipo": "reels"
- },
- {
-  "data": "2026-11-20",
-  "hora": "12:00",
-  "formato": "Reels",
-  "tema": "Feriado + Edredom R$ 10 OFF (cortes rápidos)",
-  "objetivo": "WhatsApp",
-  "status": "Aprovado pelo dono (12/11); publicação agendada",
-  "precisa": "Vídeo pronto: anuncios/2026-11-12-reestruturacao/videos/edredom-cortes-rapidos.mp4 · legenda anuncios/2026-11-12-reestruturacao/videos/legenda-edredom-cortes-rapidos.txt",
-  "tipo": "reels"
- },
- {
-  "data": "2026-11-13",
-  "hora": "07:44",
-  "formato": "Story · vídeo",
-  "tema": "Vídeo dos planos mensais (storytelling, anuncios/2026-11-12-planos/video-plano-mensal.mp4)",
-  "objetivo": "WhatsApp",
-  "status": "Publicado (pedido do dono, 13/11); media id 18083991029719792",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-01",
-  "hora": "10:00",
-  "formato": "Foto",
-  "tema": "Feliz 2027, Valadares!",
-  "objetivo": "Mensagem",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-01/feed1.jpg · Legendas prontas em posts/2027-01-01/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-01",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Obrigado por 2026. Amanhã abrimos das 7h às 11h",
-  "objetivo": "Story",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-01/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-02",
-  "hora": "10:00",
-  "formato": "Foto",
-  "tema": "A festa acabou. A louça é sua, a roupa é nossa",
-  "objetivo": "Cama, mesa e banho",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-02/feed1.jpg · Legendas prontas em posts/2027-01-02/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-02",
-  "hora": "17:00",
-  "formato": "Story",
-  "tema": "Horário de janeiro: segunda a sexta 7h às 17h, sábado 7h às 11h",
-  "objetivo": "Story",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-02/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-03",
-  "hora": "19:00",
-  "formato": "Carrossel",
-  "tema": "Voltou de viagem? 4 passos para a mala não virar bagunça",
-  "objetivo": "Dica",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-03/feed1.jpg, feed2.jpg, feed3.jpg · Legendas prontas em posts/2027-01-03/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-03",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Enquete: suas férias são na praia, na roça ou em casa?",
-  "objetivo": "Story",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-03/story.jpg · Dono: Colocar a enquete no app",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-04",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "30 peças limpas e dobradas por R$ 89,90",
-  "objetivo": "Pacote Limpo e Dobrado",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-04/feed1.jpg · Legendas prontas em posts/2027-01-04/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-04",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Bastidor: a roupa de cada cliente é lavada separada",
-  "objetivo": "Story",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-04/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-05",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "Verão é a melhor hora de cuidar do edredom",
-  "objetivo": "Edredom",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-05/feed1.jpg · Legendas prontas em posts/2027-01-05/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-05",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Travesseiro sintético: R$ 30, ou R$ 25 cada a partir de 2",
-  "objetivo": "Story",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-05/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-06",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "Terno pronto para a próxima ocasião",
-  "objetivo": "Ternos e blazers",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-06/feed1.jpg · Legendas prontas em posts/2027-01-06/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-06",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Plano mensal: assinou, ganhou a higienização de 1 edredom",
-  "objetivo": "Story",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-06/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-07",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "Seu tênis também tira férias",
-  "objetivo": "Tênis",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-07/feed1.jpg · Legendas prontas em posts/2027-01-07/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-07",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Camisa social lavada e passada no cabide: R$ 15",
-  "objetivo": "Story",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-07/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-08",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "Hóspede saindo, hóspede chegando",
-  "objetivo": "Empresas",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-08/feed1.jpg · Legendas prontas em posts/2027-01-08/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-08",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Lençol R$ 15 e fronha R$ 2,50, limpos e passados",
-  "objetivo": "Story",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-08/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-09",
-  "hora": "10:00",
-  "formato": "Foto",
-  "tema": "80 peças por mês por R$ 219,90",
-  "objetivo": "Plano mensal",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-09/feed1.jpg · Legendas prontas em posts/2027-01-09/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-09",
-  "hora": "17:00",
-  "formato": "Story",
-  "tema": "Convite para avaliar a Clean no Google",
-  "objetivo": "Story",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-09/story.jpg",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-10",
-  "hora": "19:00",
-  "formato": "Carrossel",
-  "tema": "Protetor solar, açaí e sorvete: o que fazer na hora",
-  "objetivo": "Dica",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-10/feed1.jpg, feed2.jpg, feed3.jpg · Legendas prontas em posts/2027-01-10/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-10",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Verdadeiro ou falso: água quente tira qualquer mancha? (Falso)",
-  "objetivo": "Story",
-  "status": "Arte e legenda APROVADAS pelo dono em 28/12; falta agendar no Business Suite",
-  "precisa": "Arte: posts/2027-01-10/story.jpg · Dono: Colocar o quiz no app",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-11",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "O vestido brilhou. Agora é com a gente",
-  "objetivo": "Vestidos",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-11/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-11",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "20 peças limpas e passadas: R$ 109,90",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-12",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "Botão caiu? Barra soltou? Agora a Clean resolve",
-  "objetivo": "Costura",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-12/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-12",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Como funciona: chama, a gente busca, você recebe limpo",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-13",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "A manta da sala também conta",
-  "objetivo": "Mantas, colchas e cobertores",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-13/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-13",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Antes e depois de um tênis higienizado",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": " · Dono: Mandar foto real de antes e depois de um tênis",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-14",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "40 peças limpas e passadas por R$ 169,90",
-  "objetivo": "Pacote Limpo e Passado",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-14/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-14",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Uniforme da empresa: orçamento no mesmo dia, (33) 98749-0985",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-15",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "A semana inteira de camisa pronta",
-  "objetivo": "Camisas",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-15/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-15",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Enquete: o que você mais adia, lavar, passar ou guardar?",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": " · Dono: Colocar a enquete no app",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-16",
-  "hora": "10:00",
-  "formato": "Reels",
-  "tema": "Um dia na rota da Clean por Valadares",
-  "objetivo": "Bastidor",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-16/ · dono grava o vídeo: Gravar vídeo da rota: vertical, 15 a 40 s",
-  "tipo": "reels"
- },
- {
-  "data": "2027-01-16",
-  "hora": "17:00",
-  "formato": "Story",
-  "tema": "Hoje é sábado: abertos até 11h",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-17",
-  "hora": "19:00",
-  "formato": "Carrossel",
-  "tema": "De quanto em quanto tempo você lava cada coisa?",
-  "objetivo": "Dica",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-17/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-17",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Pequenos reparos: mande a foto da peça",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-18",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "100 peças por mês, limpas e passadas",
-  "objetivo": "Plano mensal",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-18/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-18",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Sabão hipoalergênico e amaciante Downy",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-19",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "Equipe de uniforme limpo é cartão de visita",
-  "objetivo": "Empresas",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-19/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-19",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Toalha de mesa e guardanapo do almoço de domingo",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-20",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "Quando foi a última vez que você lavou o travesseiro?",
-  "objetivo": "Travesseiros e almofadas",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-20/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-20",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Seu terno volta no cabide, com capa da Clean",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-21",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "Seu negócio não pode parar por falta de toalha",
-  "objetivo": "Empresas",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-21/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-21",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "40 peças limpas e dobradas: R$ 109,90",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-22",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "O vestido do grande dia merece ser guardado limpo",
-  "objetivo": "Vestidos",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-22/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-22",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Você sabia? A Clean usa energia solar",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-23",
-  "hora": "10:00",
-  "formato": "Reels",
-  "tema": "Tem jeito certo de dobrar? Tem",
-  "objetivo": "Bastidor",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-23/ · dono grava o vídeo: Gravar vídeo da dobra e escolher outra avaliação",
-  "tipo": "reels"
- },
- {
-  "data": "2027-01-23",
-  "hora": "17:00",
-  "formato": "Story",
-  "tema": "O que dizem da Clean: avaliação real do Google",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-24",
-  "hora": "19:00",
-  "formato": "Carrossel",
-  "tema": "Volta às aulas: a lista da roupa",
-  "objetivo": "Dica",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-24/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-24",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Enquete: quem cuida do uniforme na sua casa?",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": " · Dono: Colocar a enquete no app",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-25",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "Uniforme limpo antes do primeiro sinal",
-  "objetivo": "Pacote Limpo e Dobrado",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-25/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-25",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "O tênis da escola está pronto? A Clean higieniza",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-26",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "Jaleco branco de verdade",
-  "objetivo": "Empresas",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-26/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-26",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Blazer limpo e no cabide: R$ 50",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-27",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "Você lava. A gente passa",
-  "objetivo": "Plano Passadoria",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-27/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-27",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Bastidor: roupa de cama sendo embalada com a logo da Clean",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-28",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "Lavou e o cheiro de treino ficou?",
-  "objetivo": "Roupa do dia a dia",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-28/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-28",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Serviço acima de R$ 100? Até 3x no cartão",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-29",
-  "hora": "19:00",
-  "formato": "Foto",
-  "tema": "Fevereiro sem pilha de roupa",
-  "objetivo": "Plano mensal",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-29/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-29",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Amanhã é feriado na cidade e a Clean abre das 7h às 11h",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": "",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-30",
-  "hora": "10:00",
-  "formato": "Foto",
-  "tema": "Parabéns, Valadares! 89 anos",
-  "objetivo": "Feriado",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-30/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-30",
-  "hora": "17:00",
-  "formato": "Story",
-  "tema": "Caixinha: qual é o seu lugar preferido em Valadares?",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": " · Dono: Colocar a caixinha no app",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-31",
-  "hora": "19:00",
-  "formato": "Carrossel",
-  "tema": "Tudo que a Clean lava, num post só",
-  "objetivo": "Todos os serviços",
-  "status": "Tema e legenda aprovados (28/12); falta a arte",
-  "precisa": "Legendas prontas em posts/2027-01-31/",
-  "tipo": "post"
- },
- {
-  "data": "2027-01-31",
-  "hora": "12:00",
-  "formato": "Story",
-  "tema": "Enquete: qual peça você manda primeiro em fevereiro?",
-  "objetivo": "Story",
-  "status": "Tema aprovado (28/12); falta a arte",
-  "precisa": " · Dono: Colocar a enquete no app",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-18",
-  "hora": "09:00",
-  "formato": "Story",
-  "tema": "Promo edredom R$ 10 OFF: preços",
-  "objetivo": "WhatsApp",
-  "status": "Opcional: publicar só se o dono confirmar",
-  "precisa": "Arte: anuncios/2027-01-promo-edredom/story-1-precos.png",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-20",
-  "hora": "09:00",
-  "formato": "Story",
-  "tema": "Promo edredom R$ 10 OFF: vídeo rápido",
-  "objetivo": "WhatsApp",
-  "status": "Opcional: publicar só se o dono confirmar",
-  "precisa": "Arte: anuncios/2027-01-promo-edredom/video-2-rapido.mp4",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-22",
-  "hora": "10:00",
-  "formato": "Story",
-  "tema": "Promo edredom R$ 10 OFF: últimos dias",
-  "objetivo": "WhatsApp",
-  "status": "Opcional: publicar só se o dono confirmar",
-  "precisa": "Arte: anuncios/2027-01-promo-edredom/feed-3-ultimos-dias.png",
-  "tipo": "story"
- },
- {
-  "data": "2027-01-24",
-  "hora": "09:00",
-  "formato": "Story",
-  "tema": "Promo edredom R$ 10 OFF: último dia",
-  "objetivo": "WhatsApp",
-  "status": "Opcional: publicar só se o dono confirmar",
-  "precisa": "Arte: anuncios/2027-01-promo-edredom/story-2-ultimo-dia.png",
-  "tipo": "story"
- }
+  {
+    "data": "2026-11-01",
+    "hora": "19:00",
+    "formato": "Carrossel",
+    "tema": "Roupa com cheiro de guardado na chuva: 3 cuidados",
+    "objetivo": "Salvamentos",
+    "status": "Aprovado",
+    "precisa": "",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-01",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Como funciona a Clean em 3 passos: coleta, cuidado e entrega",
+    "objetivo": "Lembrete",
+    "status": "",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-02",
+    "hora": "08:00",
+    "formato": "Post único · feriado",
+    "tema": "Feriado de Finados: estamos funcionando para ajudar sua família na rotina",
+    "objetivo": "Aviso",
+    "status": "",
+    "precisa": "",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-02",
+    "hora": "19:00",
+    "formato": "Carrossel",
+    "tema": "Guia rápido: o que significam os símbolos da etiqueta",
+    "objetivo": "Salvamentos",
+    "status": "",
+    "precisa": "",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-02",
+    "hora": "12:00",
+    "formato": "Card de serviço · Edredom",
+    "tema": "Edredom higienizado: preço por tamanho, prazo de 2 a 3 dias e coleta grátis",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-02",
+    "hora": "12:00",
+    "formato": "Story · preço",
+    "tema": "Camisa social lavada e passada por R$ 15, no cabide (troca: o post exclusivo do Facebook do dia já é edredom)",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-03",
+    "hora": "12:00",
+    "formato": "Plano mensal",
+    "tema": "Mensal Limpo + Dobrado 80 peças (20 por semana): R$ 219,90/mês",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-03",
+    "hora": "19:00",
+    "formato": "Carrossel",
+    "tema": "Por que a toalha fica áspera (e como deixar macia de novo)",
+    "objetivo": "Salvamentos",
+    "status": "",
+    "precisa": "",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-03",
+    "hora": "10:00",
+    "formato": "Card de serviço · Pacote",
+    "tema": "Pacote Limpo + Dobrado: quanto custa, o que entra e como pedir",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-03",
+    "hora": "09:00",
+    "formato": "Story",
+    "tema": "Você sabia? Usamos amaciante Downy Lírios ou Brisa",
+    "objetivo": "Lembrete",
+    "status": "",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-04",
+    "hora": "19:00",
+    "formato": "Edredom · preços (arte BestContent)",
+    "tema": "Casa pronta para as visitas de fim de ano: edredom limpinho, fofo e cheiroso — Solteiro R$ 50 · Casal R$ 60 · Queen R$ 70 · King R$ 80 · 2 peças 5% off, 3 ou mais 10% off",
+    "objetivo": "WhatsApp",
+    "status": "Arte pronta (BestContent, aprovada 03/11)",
+    "precisa": "Imagem pronta: posts/2026-11-04/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-04",
+    "hora": "12:00",
+    "formato": "Card de serviço · Plano mensal",
+    "tema": "Plano mensal da semana: valor, quantidade de peças e edredom grátis na assinatura",
+    "objetivo": "WhatsApp",
+    "status": "Arte pronta (BestContent, 03/11)",
+    "precisa": "Imagem pronta: posts/2026-11-04/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-04",
+    "hora": "12:00",
+    "formato": "Story · preço",
+    "tema": "Pacote Limpo + Dobrado 20 peças por R$ 69,90 · fica pronto no mesmo dia (entrega na próxima rota ou retirada na Clean no mesmo dia)",
+    "objetivo": "WhatsApp",
+    "status": "Arte pronta (BestContent, 03/11)",
+    "precisa": "Imagem pronta: posts/2026-11-04/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-05",
+    "hora": "12:00",
+    "formato": "Plano mensal",
+    "tema": "Mensal Limpo + Dobrado 100 peças (25 por semana): R$ 249,90/mês · o mais escolhido",
+    "objetivo": "WhatsApp",
+    "status": "Arte pronta (BestContent, 04/11)",
+    "precisa": "Imagem pronta: posts/2026-11-05/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-05",
+    "hora": "19:00",
+    "formato": "Post único · PJ",
+    "tema": "Anfitriões de Airbnb: enxoval impecável para a temporada de fim de ano",
+    "objetivo": "Contato B2B",
+    "status": "Arte pronta (BestContent, 04/11)",
+    "precisa": "Imagem pronta: posts/2026-11-05/feed2.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-05",
+    "hora": "10:00",
+    "formato": "Pergunta · engajamento",
+    "tema": "Pergunta para GV: qual roupa mais dá trabalho de lavar na sua casa? (responder todos os comentários)",
+    "objetivo": "Comentários",
+    "status": "Arte pronta (BestContent, 04/11)",
+    "precisa": "Imagem pronta: posts/2026-11-05/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-05",
+    "hora": "09:00",
+    "formato": "Story · preço (arte BestContent)",
+    "tema": "Formaturas, casamentos e festas: terno e vestido impecáveis — Blazer R$ 50 · Terno 2 peças R$ 70 · Terno completo R$ 80 · Vestido de festa a partir de R$ 80 · Vestido de noiva a partir de R$ 350",
+    "objetivo": "WhatsApp",
+    "status": "Arte pronta (BestContent, aprovada 03/11)",
+    "precisa": "Imagem pronta: posts/2026-11-05/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-06",
+    "hora": "19:00",
+    "formato": "Post único · ternos e vestidos (arte BestContent)",
+    "tema": "Formaturas, casamentos e festas: seu terno e seu vestido impecáveis para o grande dia — Blazer R$ 50 · Terno 2 peças R$ 70 · Terno completo R$ 80 · Vestido de festa a partir de R$ 80 · Vestido de noiva a partir de R$ 350 · higienizados, passados e entregues no cabide",
+    "objetivo": "WhatsApp",
+    "status": "Arte pronta (BestContent, aprovada 03/11)",
+    "precisa": "Imagem pronta: posts/2026-11-06/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-06",
+    "hora": "12:00",
+    "formato": "Card de serviço · PJ",
+    "tema": "Para empresas em GV: Airbnb, restaurantes, salões e uniformes com coleta programada (WhatsApp empresas)",
+    "objetivo": "WhatsApp PJ",
+    "status": "Arte pronta (BestContent, 05/11)",
+    "precisa": "Imagem pronta: posts/2026-11-06/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-06",
+    "hora": "12:00",
+    "formato": "Story · preço",
+    "tema": "Plano mensal Limpo + Dobrado 100 peças: R$ 249,90/mês",
+    "objetivo": "WhatsApp",
+    "status": "Arte pronta (BestContent, 05/11) — aprovada pelo dono como está; publicação agendada",
+    "precisa": "Imagem pronta: posts/2026-11-06/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-07",
+    "hora": "10:00",
+    "formato": "Pacote avulso",
+    "tema": "Limpo + Dobrado 20 peças por R$ 69,90, sem mensalidade",
+    "objetivo": "WhatsApp",
+    "status": "Prompt enviado ao dono (05/11); legendas prontas aguardando aprovação",
+    "precisa": "Imagem BestContent: posts/2026-11-07/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-07",
+    "hora": "12:00",
+    "formato": "Post único",
+    "tema": "Como funciona: chama no WhatsApp, a gente coleta, cuida e entrega em 2 a 3 dias",
+    "objetivo": "WhatsApp",
+    "status": "Prompt enviado ao dono (05/11); legendas prontas aguardando aprovação",
+    "precisa": "Imagem BestContent: posts/2026-11-07/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-07",
+    "hora": "19:00",
+    "formato": "Story · preço (arte BestContent)",
+    "tema": "Casa pronta para as visitas de fim de ano: edredom Solteiro R$ 50 · Casal R$ 60 · Queen R$ 70 · King R$ 80 · 2 peças 5% off, 3 ou mais 10% off",
+    "objetivo": "WhatsApp",
+    "status": "Arte pronta (BestContent, aprovada 03/11)",
+    "precisa": "Imagem pronta: posts/2026-11-07/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-08",
+    "hora": "19:00",
+    "formato": "Carrossel",
+    "tema": "De quanto em quanto tempo lavar lençol, fronha, toalha e edredom",
+    "objetivo": "Salvamentos",
+    "status": "Aprovado pelo dono (07/11); agendado",
+    "precisa": "Imagem pronta: posts/2026-11-08/feed1.jpg, feed2.jpg, feed3.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-08",
+    "hora": "12:00",
+    "formato": "Dica · salvar",
+    "tema": "Dica de cuidado com roupa para salvar e compartilhar (tema diferente do feed do dia)",
+    "objetivo": "Compartilhamentos",
+    "status": "Aprovado pelo dono (07/11); agendado",
+    "precisa": "Imagem pronta: posts/2026-11-08/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-08",
+    "hora": "12:00",
+    "formato": "Story · preço",
+    "tema": "Plano de Passadoria 60 peças: R$ 199,90/mês · você lava, a Clean passa",
+    "objetivo": "WhatsApp",
+    "status": "Aprovado pelo dono (07/11); agendado",
+    "precisa": "Imagem pronta: posts/2026-11-08/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-09",
+    "hora": "12:00",
+    "formato": "Plano mensal",
+    "tema": "Mensal Limpo + Dobrado 120 peças (30 por semana): R$ 289,90/mês",
+    "objetivo": "WhatsApp",
+    "status": "Aprovado pelo dono (08/11); publicação agendada",
+    "precisa": "Imagem pronta (Canva, logo oficial, aprovada 08/11): posts/2026-11-09/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-09",
+    "hora": "19:00",
+    "formato": "Card de serviço · Edredom",
+    "tema": "Edredom higienizado: preço por tamanho, prazo de 2 a 3 dias e coleta grátis",
+    "objetivo": "WhatsApp",
+    "status": "Aprovado pelo dono (08/11); publicação agendada",
+    "precisa": "Imagem pronta (Canva, logo oficial, aprovada 08/11): posts/2026-11-09/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-09",
+    "hora": "19:00",
+    "formato": "Story",
+    "tema": "Enquete: você prefere roupa dobrada ou passada?",
+    "objetivo": "Interação",
+    "status": "Aprovado pelo dono (08/11); publicação agendada",
+    "precisa": "Imagem pronta (Canva, logo oficial, aprovada 08/11): posts/2026-11-09/story.jpg · adicionar o adesivo de enquete no app",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-10",
+    "hora": "12:00",
+    "formato": "Plano mensal",
+    "tema": "Mensal Limpo + Passado 80 peças (20 por semana): R$ 319,90/mês",
+    "objetivo": "WhatsApp",
+    "status": "Aprovado (imagem 08/11, legendas 09/11); publicação agendada",
+    "precisa": "Imagem pronta (Canva, logo oficial, aprovada 08/11): posts/2026-11-10/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-10",
+    "hora": "19:00",
+    "formato": "Carrossel",
+    "tema": "Calor em GV: roupa de academia com cheiro mesmo depois de lavar",
+    "objetivo": "Salvamentos",
+    "status": "Aprovado (imagem 08/11, legendas 09/11); publicação agendada",
+    "precisa": "Imagem pronta (Canva, logo oficial, aprovada 08/11): posts/2026-11-10/feed2-1.jpg, feed2-2.jpg, feed2-3.jpg (carrossel)",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-10",
+    "hora": "10:00",
+    "formato": "Card de serviço · Pacote",
+    "tema": "Pacote Limpo + Dobrado: quanto custa, o que entra e como pedir",
+    "objetivo": "WhatsApp",
+    "status": "Aprovado (imagem 08/11, legendas 09/11); publicação agendada",
+    "precisa": "Imagem pronta (Canva, logo oficial, aprovada 08/11): posts/2026-11-10/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-10",
+    "hora": "09:00",
+    "formato": "Story · preço",
+    "tema": "Camisa social lavada e passada no cabide por R$ 15",
+    "objetivo": "WhatsApp",
+    "status": "Aprovado (imagem 08/11, legendas 09/11); publicação agendada",
+    "precisa": "Imagem pronta (Canva, logo oficial, aprovada 08/11): posts/2026-11-10/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-11",
+    "hora": "12:00",
+    "formato": "Edredom · desconto",
+    "tema": "Mande 2 edredons e ganhe 5% de desconto; 3 ou mais, 10%",
+    "objetivo": "WhatsApp",
+    "status": "Aprovado (imagem 09/11, legendas 10/11); publicação agendada",
+    "precisa": "Imagem pronta (Canva, logo oficial, aprovada 09/11): posts/2026-11-11/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-11",
+    "hora": "19:00",
+    "formato": "Card de serviço · Plano mensal",
+    "tema": "Plano mensal da semana: valor, quantidade de peças e edredom grátis na assinatura",
+    "objetivo": "WhatsApp",
+    "status": "Aprovado (imagem 09/11, legendas 10/11); publicação agendada",
+    "precisa": "Imagem pronta (Canva, logo oficial, aprovada 09/11): posts/2026-11-11/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-11",
+    "hora": "19:00",
+    "formato": "Story",
+    "tema": "Dica: jeans dura mais lavado do avesso e em água fria",
+    "objetivo": "Lembrete",
+    "status": "Aprovado (imagem 09/11, legendas 10/11); publicação agendada",
+    "precisa": "Imagem pronta (Canva, logo oficial, aprovada 09/11): posts/2026-11-11/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-12",
+    "hora": "12:00",
+    "formato": "Plano mensal",
+    "tema": "Mensal Limpo + Passado 100 peças (25 por semana): R$ 379,90/mês · o mais escolhido",
+    "objetivo": "WhatsApp",
+    "status": "Imagem aprovada pelo dono (10/11); legendas prontas (11/11), aguardando aprovação",
+    "precisa": "Imagem pronta (Canva, logo oficial, aprovada 10/11): posts/2026-11-12/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-12",
+    "hora": "19:00",
+    "formato": "Post único",
+    "tema": "Formaturas e casamentos: terno R$ 70 · terno completo R$ 80, no cabide",
+    "objetivo": "WhatsApp",
+    "status": "Imagem aprovada pelo dono (10/11); legendas prontas (11/11), aguardando aprovação",
+    "precisa": "Imagem pronta (Canva, logo oficial, aprovada 10/11): posts/2026-11-12/feed2.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-12",
+    "hora": "10:00",
+    "formato": "Pergunta · engajamento",
+    "tema": "Pergunta para GV: qual roupa mais dá trabalho de lavar na sua casa? (responder todos os comentários)",
+    "objetivo": "Comentários",
+    "status": "Imagem aprovada pelo dono (10/11); legendas prontas (11/11), aguardando aprovação",
+    "precisa": "Imagem pronta (Canva, logo oficial, aprovada 10/11): posts/2026-11-12/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-12",
+    "hora": "09:00",
+    "formato": "Story · preço",
+    "tema": "Pacote Limpo + Dobrado 30 peças por R$ 89,90",
+    "objetivo": "WhatsApp",
+    "status": "Imagem aprovada pelo dono (10/11); legendas prontas (11/11), aguardando aprovação",
+    "precisa": "Imagem pronta (Canva, logo oficial, aprovada 10/11): posts/2026-11-12/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-13",
+    "hora": "12:00",
+    "formato": "Pacote avulso",
+    "tema": "Limpo + Dobrado 30 peças por R$ 89,90 · o mais escolhido",
+    "objetivo": "WhatsApp",
+    "status": "Publicado (IG 18062325695661065; FB 109109548529077_1110483958411067; Google com foto)",
+    "precisa": "Imagem pronta: posts/2026-11-13/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-13",
+    "hora": "19:00",
+    "formato": "Card de serviço · PJ",
+    "tema": "Para empresas em GV: Airbnb, restaurantes, salões e uniformes com coleta programada (WhatsApp empresas)",
+    "objetivo": "WhatsApp PJ",
+    "status": "Publicado (FB 109109548529077_1110773665048763)",
+    "precisa": "Imagem pronta: posts/2026-11-13/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-13",
+    "hora": "19:00",
+    "formato": "Story",
+    "tema": "Mito ou verdade: água quente tira qualquer mancha? (MITO: em sangue, leite e ovo fixa a sujeira; começar com água fria)",
+    "objetivo": "Interação",
+    "status": "Publicado (IG 18130589194636466)",
+    "precisa": "Imagem pronta: posts/2026-11-13/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-14",
+    "hora": "10:00",
+    "formato": "Edredom · preços",
+    "tema": "Verão chegando: higienize antes de guardar. Mantas, colchas e cobertores de R$ 40 a R$ 70",
+    "objetivo": "WhatsApp",
+    "status": "Publicado 14/11 ~10:35 (IG 17919540585538790, FB 109109548529077_1111453741647422, Google)",
+    "precisa": "Imagem pronta: posts/2026-11-14/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-14",
+    "hora": "12:00",
+    "formato": "Post único",
+    "tema": "Como funciona: chama no WhatsApp, a gente coleta, cuida e entrega em 2 a 3 dias",
+    "objetivo": "WhatsApp",
+    "status": "Publicado 14/11 12:00 (FB 109109548529077_1111528161639980)",
+    "precisa": "Imagem pronta: posts/2026-11-14/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-14",
+    "hora": "19:00",
+    "formato": "Story · preço",
+    "tema": "Plano de Passadoria 70 peças: R$ 219,90/mês",
+    "objetivo": "WhatsApp",
+    "status": "Publicado 14/11 19:00 (IG story 18170692696480701)",
+    "precisa": "Imagem pronta: posts/2026-11-14/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-15",
+    "hora": "19:00",
+    "formato": "Post interativo",
+    "tema": "Qual tarefa de casa você mais adia? (enquete nos comentários)",
+    "objetivo": "Comentários",
+    "status": "Publicado 15/11 19:00 (IG 18647874013040976, FB 109109548529077_1112769541515842, Google)",
+    "precisa": "Imagem pronta: posts/2026-11-15/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-15",
+    "hora": "12:00",
+    "formato": "Dica · salvar",
+    "tema": "Dica de cuidado com roupa para salvar e compartilhar (tema diferente do feed do dia)",
+    "objetivo": "Compartilhamentos",
+    "status": "Publicado 15/11 12:00 (FB 109109548529077_1112482611544535)",
+    "precisa": "Imagem pronta: posts/2026-11-15/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-15",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Enquete: quantas peças sua casa lava por semana?",
+    "objetivo": "Interação",
+    "status": "Publicado 15/11 12:00 (IG story 17905087314372112) · adesivo de enquete pelo app",
+    "precisa": "Imagem pronta: posts/2026-11-15/story.jpg · adicionar o adesivo de enquete no app",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-16",
+    "hora": "08:00",
+    "formato": "Plano mensal",
+    "tema": "Mensal Limpo + Passado 120 peças (30 por semana): R$ 439,90/mês",
+    "objetivo": "WhatsApp",
+    "status": "Publicado 16/11 08:00 (IG 17937923541409157, FB 109109548529077_1113245751468221, Google)",
+    "precisa": "Imagem pronta: posts/2026-11-16/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-16",
+    "hora": "12:00",
+    "formato": "Card de serviço · Edredom",
+    "tema": "Edredom higienizado: preço por tamanho, prazo de 2 a 3 dias e coleta grátis",
+    "objetivo": "WhatsApp",
+    "status": "Publicado 16/11 12:00 (FB 109109548529077_1113436888115774)",
+    "precisa": "Imagem pronta: posts/2026-11-16/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-16",
+    "hora": "19:00",
+    "formato": "Story · preço",
+    "tema": "Edredom solteiro por R$ 50: o quarto das crianças também merece",
+    "objetivo": "WhatsApp",
+    "status": "Publicado 16/11 19:00 (IG story 18119275745024163)",
+    "precisa": "Imagem pronta: posts/2026-11-16/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-17",
+    "hora": "19:00",
+    "formato": "Plano mensal",
+    "tema": "Passadoria 60 peças (15 por semana): R$ 199,90/mês · você lava, a Clean passa",
+    "objetivo": "WhatsApp",
+    "status": "Publicado 17/11 19:00 (IG 18252190990311128, FB 109109548529077_1114670641325732, Google)",
+    "precisa": "Imagem pronta: posts/2026-11-17/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-17",
+    "hora": "12:00",
+    "formato": "Card de serviço · Pacote",
+    "tema": "Pacote Limpo + Dobrado: quanto custa, o que entra e como pedir",
+    "objetivo": "WhatsApp",
+    "status": "Publicado 17/11 12:00 (FB 109109548529077_1114383408021122)",
+    "precisa": "Imagem pronta: posts/2026-11-17/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-17",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Diferencial: sua roupa é lavada separada, nunca misturada",
+    "objetivo": "Lembrete",
+    "status": "Publicado 17/11 12:00 (IG story 18099378551661505)",
+    "precisa": "Imagem pronta: posts/2026-11-17/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-18",
+    "hora": "08:00",
+    "formato": "Edredom",
+    "tema": "Ácaros e noite mal dormida: edredom higienizado a partir de R$ 50",
+    "objetivo": "WhatsApp",
+    "status": "Publicado 18/11 08:55",
+    "precisa": "Imagem pronta: posts/2026-11-18/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-18",
+    "hora": "12:00",
+    "formato": "Card de serviço · Plano mensal",
+    "tema": "Plano mensal da semana: valor, quantidade de peças e edredom grátis na assinatura",
+    "objetivo": "WhatsApp",
+    "status": "Aprovado pelo dono (17/11); publicação agendada",
+    "precisa": "Imagem pronta: posts/2026-11-18/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-18",
+    "hora": "19:00",
+    "formato": "Story · preço",
+    "tema": "Pacote Limpo + Passado 30 peças por R$ 144,90",
+    "objetivo": "WhatsApp",
+    "status": "Aprovado pelo dono (17/11); publicação agendada",
+    "precisa": "Imagem pronta: posts/2026-11-18/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-19",
+    "hora": "19:00",
+    "formato": "Pacote avulso",
+    "tema": "Limpo + Dobrado 40 peças por R$ 109,90",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-19",
+    "hora": "12:00",
+    "formato": "Pergunta · engajamento",
+    "tema": "Pergunta para GV: qual roupa mais dá trabalho de lavar na sua casa? (responder todos os comentários)",
+    "objetivo": "Comentários",
+    "status": "",
+    "precisa": "",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-19",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Quiz: o que significa o triângulo na etiqueta?",
+    "objetivo": "Interação",
+    "status": "",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-20",
+    "hora": "08:00",
+    "formato": "Post único · feriado",
+    "tema": "Feriado de Consciência Negra: estamos funcionando para ajudar sua família na rotina",
+    "objetivo": "Aviso",
+    "status": "Publicado 20/11 10:19 (IG+FB) · Google 20/11 10:23 (em análise)",
+    "precisa": "Imagem pronta: posts/2026-11-20/feed1.jpg",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-20",
+    "hora": "12:00",
+    "formato": "Post único · feriado",
+    "tema": "Consciência Negra: estamos abertos e com coleta normal (versão Facebook do aviso)",
+    "objetivo": "Aviso",
+    "status": "Não publicado — agendamento com arte errada apagado a pedido do dono (20/11)",
+    "precisa": "Imagem pronta: posts/2026-11-20/fb-extra.jpg",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-20",
+    "hora": "19:00",
+    "formato": "Story · preço",
+    "tema": "Pacote 20 peças L+D de R$ 69,90 por R$ 59,90 (só até 30/11)",
+    "objetivo": "WhatsApp",
+    "status": "Não publicado — dono pausou em 20/11 (retomar no dia seguinte)",
+    "precisa": "Imagem pronta: posts/2026-11-20/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-21",
+    "hora": "10:00",
+    "formato": "Plano mensal",
+    "tema": "Passadoria 70 peças: R$ 219,90/mês",
+    "objetivo": "WhatsApp",
+    "status": "Aprovado pelo dono (19/11); publicação automática pela API 21/11 10:00",
+    "precisa": "Imagem pronta: posts/2026-11-21/feed1.jpg",
+    "tipo": "post",
+    "api": "aprovado"
+  },
+  {
+    "data": "2026-11-21",
+    "hora": "12:00",
+    "formato": "Post único",
+    "tema": "Como funciona: chama no WhatsApp, a gente coleta, cuida e entrega em 2 a 3 dias",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-21",
+    "hora": "19:00",
+    "formato": "Story",
+    "tema": "Contagem regressiva: Black Friday Clean vem aí",
+    "objetivo": "Lembrete",
+    "status": "",
+    "precisa": "Adicionar o adesivo no app antes de publicar",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-22",
+    "hora": "19:00",
+    "formato": "Post único",
+    "tema": "Vem aí a Black Friday Clean (aviso)",
+    "objetivo": "Expectativa",
+    "status": "",
+    "precisa": "Definir a oferta de Black Friday",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-22",
+    "hora": "12:00",
+    "formato": "Dica · salvar",
+    "tema": "Dica de cuidado com roupa para salvar e compartilhar (tema diferente do feed do dia)",
+    "objetivo": "Compartilhamentos",
+    "status": "",
+    "precisa": "",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-22",
+    "hora": "12:00",
+    "formato": "Story · preço",
+    "tema": "Festas de fim de ano: vestido de festa a partir de R$ 80",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-23",
+    "hora": "melhor",
+    "formato": "Plano mensal",
+    "tema": "Família grande? Plano mensal de até 240 peças por mês",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-23",
+    "hora": "oposto",
+    "formato": "Card de serviço · Edredom",
+    "tema": "Edredom higienizado: preço por tamanho, prazo de 2 a 3 dias e coleta grátis",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-23",
+    "hora": "oposto",
+    "formato": "Story",
+    "tema": "Enquete: qual peça você mais gostaria de mandar para a lavanderia?",
+    "objetivo": "Interação",
+    "status": "",
+    "precisa": "Adicionar o adesivo no app antes de publicar",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-24",
+    "hora": "melhor",
+    "formato": "Post único",
+    "tema": "Black Friday Clean: a oferta",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "Oferta definida",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-24",
+    "hora": "oposto",
+    "formato": "Card de serviço · Pacote",
+    "tema": "Pacote Limpo + Dobrado: quanto custa, o que entra e como pedir",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-24",
+    "hora": "oposto",
+    "formato": "Story · preço",
+    "tema": "Plano mensal Limpo + Dobrado 80 peças: R$ 219,90/mês",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-25",
+    "hora": "melhor",
+    "formato": "Edredom · preços",
+    "tema": "Visitas de fim de ano: edredons a partir de R$ 50 e pillow top a partir de R$ 100",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-25",
+    "hora": "oposto",
+    "formato": "Card de serviço · Plano mensal",
+    "tema": "Plano mensal da semana: valor, quantidade de peças e edredom grátis na assinatura",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-25",
+    "hora": "oposto",
+    "formato": "Story",
+    "tema": "Verdadeiro ou falso: amaciante demais deixa a toalha menos absorvente?",
+    "objetivo": "Interação",
+    "status": "",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-26",
+    "hora": "melhor",
+    "formato": "Pacote avulso",
+    "tema": "Limpo + Passado: 20 peças R$ 109,90 · 30 peças R$ 144,90 · 40 peças R$ 169,90",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-26",
+    "hora": "oposto",
+    "formato": "Pergunta · engajamento",
+    "tema": "Pergunta para GV: qual roupa mais dá trabalho de lavar na sua casa? (responder todos os comentários)",
+    "objetivo": "Comentários",
+    "status": "",
+    "precisa": "",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-26",
+    "hora": "oposto",
+    "formato": "Story · preço",
+    "tema": "Mantas, colchas e cobertores a partir de R$ 40",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-27",
+    "hora": "melhor",
+    "formato": "Post único",
+    "tema": "É hoje: Black Friday Clean",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "Oferta definida",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-27",
+    "hora": "oposto",
+    "formato": "Card de serviço · Black Friday",
+    "tema": "Black Friday Clean: oferta do dia em destaque para quem ainda não conhece a Clean",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-27",
+    "hora": "oposto",
+    "formato": "Story",
+    "tema": "O que os clientes dizem (outra avaliação real do Google)",
+    "objetivo": "Lembrete",
+    "status": "",
+    "precisa": "Escolher outra avaliação real do Google",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-28",
+    "hora": "10:00",
+    "formato": "Edredom · antes e depois",
+    "tema": "Mais um edredom renovado na Clean",
+    "objetivo": "Alcance",
+    "status": "",
+    "precisa": "Fotos de antes e depois de outro edredom",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-28",
+    "hora": "12:00",
+    "formato": "Post único",
+    "tema": "Como funciona: chama no WhatsApp, a gente coleta, cuida e entrega em 2 a 3 dias",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-28",
+    "hora": "19:00",
+    "formato": "Story · preço",
+    "tema": "Pacote de 10 camisas sociais por R$ 134,90",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-29",
+    "hora": "19:00",
+    "formato": "Pacote avulso",
+    "tema": "Camisas sociais no cabide: 5 por R$ 69,90 · 10 por R$ 134,90 · 15 por R$ 194,90",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-29",
+    "hora": "12:00",
+    "formato": "Dica · salvar",
+    "tema": "Dica de cuidado com roupa para salvar e compartilhar (tema diferente do feed do dia)",
+    "objetivo": "Compartilhamentos",
+    "status": "",
+    "precisa": "",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-29",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Dica: 3 cuidados para a roupa preta não desbotar",
+    "objetivo": "Lembrete",
+    "status": "",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-30",
+    "hora": "melhor",
+    "formato": "Plano mensal",
+    "tema": "Dezembro sem pilha de roupa: planos de 80 a 240 peças, do solteiro à família grande",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "post"
+  },
+  {
+    "data": "2026-11-30",
+    "hora": "oposto",
+    "formato": "Card de serviço · Edredom",
+    "tema": "Edredom higienizado: preço por tamanho, prazo de 2 a 3 dias e coleta grátis",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "facebook"
+  },
+  {
+    "data": "2026-11-30",
+    "hora": "oposto",
+    "formato": "Story · preço",
+    "tema": "Edredom limpinho para o Natal: casal R$ 60, 3 ou mais com 10% off",
+    "objetivo": "WhatsApp",
+    "status": "",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "pendente",
+    "hora": "19:00",
+    "formato": "Edredom · antes e depois",
+    "tema": "Edredom encardido x higienizado na Clean",
+    "objetivo": "Alcance",
+    "status": "Reagendar — saiu de 2026-11-04 19:00 em 03/11 para entrar arte BestContent",
+    "precisa": "Fotos de antes e depois de um edredom",
+    "tipo": "post"
+  },
+  {
+    "data": "pendente",
+    "hora": "09:00",
+    "formato": "Story",
+    "tema": "Coleta e entrega grátis em toda Governador Valadares",
+    "objetivo": "Lembrete",
+    "status": "Reagendar — saiu de 2026-11-05 09:00 em 03/11 para entrar arte BestContent",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "pendente",
+    "hora": "19:00",
+    "formato": "Story",
+    "tema": "Horário de funcionamento: segunda a sábado, inclusive feriados",
+    "objetivo": "Lembrete",
+    "status": "Reagendar — saiu de 2026-11-07 19:00 em 03/11 para entrar arte BestContent",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2026-11-14",
+    "hora": "12:00",
+    "formato": "Reels",
+    "tema": "Pacote 20 peças L+D de R$ 69,90 por R$ 59,90 (storytelling)",
+    "objetivo": "WhatsApp",
+    "status": "Publicado (14/11 12:00)",
+    "precisa": "Vídeo pronto: anuncios/2026-11-12-reestruturacao/videos/pacotes-storytelling.mp4 · legenda anuncios/2026-11-12-reestruturacao/videos/legenda-pacotes-storytelling.txt",
+    "tipo": "reels"
+  },
+  {
+    "data": "2026-11-16",
+    "hora": "12:00",
+    "formato": "Reels",
+    "tema": "Edredom R$ 10 OFF (storytelling)",
+    "objetivo": "WhatsApp",
+    "status": "Publicado 16/11 12:00 (IG 18184448014437179)",
+    "precisa": "Vídeo pronto: anuncios/2026-11-12-reestruturacao/videos/edredom-storytelling.mp4 · legenda anuncios/2026-11-12-reestruturacao/videos/legenda-edredom-storytelling.txt",
+    "tipo": "reels"
+  },
+  {
+    "data": "2026-11-18",
+    "hora": "12:00",
+    "formato": "Reels",
+    "tema": "Pacote 20 peças L+D de R$ 69,90 por R$ 59,90 (cortes rápidos)",
+    "objetivo": "WhatsApp",
+    "status": "Publicado 18/11 13:04",
+    "precisa": "Vídeo pronto: anuncios/2026-11-12-reestruturacao/videos/pacotes-cortes-rapidos.mp4 · legenda anuncios/2026-11-12-reestruturacao/videos/legenda-pacotes-cortes-rapidos.txt",
+    "tipo": "reels"
+  },
+  {
+    "data": "2026-11-20",
+    "hora": "12:00",
+    "formato": "Reels",
+    "tema": "Feriado + Edredom R$ 10 OFF (cortes rápidos)",
+    "objetivo": "WhatsApp",
+    "status": "Aprovado pelo dono (12/11); publicação agendada",
+    "precisa": "Vídeo pronto: anuncios/2026-11-12-reestruturacao/videos/edredom-cortes-rapidos.mp4 · legenda anuncios/2026-11-12-reestruturacao/videos/legenda-edredom-cortes-rapidos.txt",
+    "tipo": "reels"
+  },
+  {
+    "data": "2026-11-13",
+    "hora": "07:44",
+    "formato": "Story · vídeo",
+    "tema": "Vídeo dos planos mensais (storytelling, anuncios/2026-11-12-planos/video-plano-mensal.mp4)",
+    "objetivo": "WhatsApp",
+    "status": "Publicado (pedido do dono, 13/11); media id 18083991029719792",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-01",
+    "hora": "10:00",
+    "formato": "Foto",
+    "tema": "Feliz 2027, Valadares!",
+    "objetivo": "Mensagem",
+    "status": "Agendado no Business Suite para 01/01 10:00 (Instagram e Facebook)",
+    "precisa": "Arte: posts/2027-01-01/feed1.jpg · Legendas prontas em posts/2027-01-01/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-01",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Obrigado por 2026. Amanhã abrimos das 7h às 11h",
+    "objetivo": "Story",
+    "status": "Agendado no Business Suite para 01/01 12:00 (Instagram; vai ao Facebook pelo compartilhamento automático)",
+    "precisa": "Arte: posts/2027-01-01/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-02",
+    "hora": "10:00",
+    "formato": "Foto",
+    "tema": "A festa acabou. A louça é sua, a roupa é nossa",
+    "objetivo": "Cama, mesa e banho",
+    "status": "Agendado no Business Suite para 02/01 10:00 (Instagram e Facebook)",
+    "precisa": "Arte: posts/2027-01-02/feed1.jpg · Legendas prontas em posts/2027-01-02/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-02",
+    "hora": "17:00",
+    "formato": "Story",
+    "tema": "Horário de janeiro: segunda a sexta 7h às 17h, sábado 7h às 11h",
+    "objetivo": "Story",
+    "status": "Agendado no Business Suite para 02/01 17:00 (Instagram; vai ao Facebook pelo compartilhamento automático)",
+    "precisa": "Arte: posts/2027-01-02/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-03",
+    "hora": "19:00",
+    "formato": "Carrossel",
+    "tema": "Voltou de viagem? 4 passos para a mala não virar bagunça",
+    "objetivo": "Dica",
+    "status": "Agendado no Business Suite para 03/01 19:00 (Instagram e Facebook)",
+    "precisa": "Arte: posts/2027-01-03/feed1.jpg, feed2.jpg, feed3.jpg · Legendas prontas em posts/2027-01-03/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-03",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Enquete: suas férias são na praia, na roça ou em casa?",
+    "objetivo": "Story",
+    "status": "Agendado no Business Suite para 03/01 12:00 (Instagram; vai ao Facebook pelo compartilhamento automático); sem adesivo de enquete, o editor do computador não oferece",
+    "precisa": "Arte: posts/2027-01-03/story.jpg · Dono: Colocar a enquete no app",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-04",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "30 peças limpas e dobradas por R$ 89,90",
+    "objetivo": "Pacote Limpo e Dobrado",
+    "status": "Agendado no Business Suite para 04/01 19:00 (Instagram e Facebook)",
+    "precisa": "Arte: posts/2027-01-04/feed1.jpg · Legendas prontas em posts/2027-01-04/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-04",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Bastidor: a roupa de cada cliente é lavada separada",
+    "objetivo": "Story",
+    "status": "Agendado no Business Suite para 04/01 12:00 (Instagram; vai ao Facebook pelo compartilhamento automático)",
+    "precisa": "Arte: posts/2027-01-04/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-05",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "Verão é a melhor hora de cuidar do edredom",
+    "objetivo": "Edredom",
+    "status": "Agendado no Business Suite para 05/01 19:00 (Instagram e Facebook)",
+    "precisa": "Arte: posts/2027-01-05/feed1.jpg · Legendas prontas em posts/2027-01-05/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-05",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Travesseiro sintético: R$ 30, ou R$ 25 cada a partir de 2",
+    "objetivo": "Story",
+    "status": "Agendado no Business Suite para 05/01 12:00 (Instagram; vai ao Facebook pelo compartilhamento automático)",
+    "precisa": "Arte: posts/2027-01-05/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-06",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "Terno pronto para a próxima ocasião",
+    "objetivo": "Ternos e blazers",
+    "status": "Agendado no Business Suite para 06/01 19:00 (Instagram e Facebook)",
+    "precisa": "Arte: posts/2027-01-06/feed1.jpg · Legendas prontas em posts/2027-01-06/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-06",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Plano mensal: assinou, ganhou a higienização de 1 edredom",
+    "objetivo": "Story",
+    "status": "Agendado no Business Suite para 06/01 12:00 (Instagram; vai ao Facebook pelo compartilhamento automático)",
+    "precisa": "Arte: posts/2027-01-06/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-07",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "Seu tênis também tira férias",
+    "objetivo": "Tênis",
+    "status": "Agendado no Business Suite para 07/01 19:00 (Instagram e Facebook)",
+    "precisa": "Arte: posts/2027-01-07/feed1.jpg · Legendas prontas em posts/2027-01-07/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-07",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Camisa social lavada e passada no cabide: R$ 15",
+    "objetivo": "Story",
+    "status": "Agendado no Business Suite para 07/01 12:00 (Instagram; vai ao Facebook pelo compartilhamento automático)",
+    "precisa": "Arte: posts/2027-01-07/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-08",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "Hóspede saindo, hóspede chegando",
+    "objetivo": "Empresas",
+    "status": "Agendado no Business Suite para 08/01 19:00 (Instagram e Facebook)",
+    "precisa": "Arte: posts/2027-01-08/feed1.jpg · Legendas prontas em posts/2027-01-08/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-08",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Lençol R$ 15 e fronha R$ 2,50, limpos e passados",
+    "objetivo": "Story",
+    "status": "Agendado no Business Suite para 08/01 12:00 (Instagram; vai ao Facebook pelo compartilhamento automático)",
+    "precisa": "Arte: posts/2027-01-08/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-09",
+    "hora": "10:00",
+    "formato": "Foto",
+    "tema": "80 peças por mês por R$ 219,90",
+    "objetivo": "Plano mensal",
+    "status": "Agendado no Business Suite para 09/01 10:00 (Instagram e Facebook)",
+    "precisa": "Arte: posts/2027-01-09/feed1.jpg · Legendas prontas em posts/2027-01-09/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-09",
+    "hora": "17:00",
+    "formato": "Story",
+    "tema": "Convite para avaliar a Clean no Google",
+    "objetivo": "Story",
+    "status": "Agendado no Business Suite para 09/01 17:00 (Instagram; vai ao Facebook pelo compartilhamento automático)",
+    "precisa": "Arte: posts/2027-01-09/story.jpg",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-10",
+    "hora": "19:00",
+    "formato": "Carrossel",
+    "tema": "Protetor solar, açaí e sorvete: o que fazer na hora",
+    "objetivo": "Dica",
+    "status": "Agendado no Business Suite para 10/01 19:00 (Instagram e Facebook)",
+    "precisa": "Arte: posts/2027-01-10/feed1.jpg, feed2.jpg, feed3.jpg · Legendas prontas em posts/2027-01-10/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-10",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Verdadeiro ou falso: água quente tira qualquer mancha? (Falso)",
+    "objetivo": "Story",
+    "status": "Agendado no Business Suite para 10/01 12:00 (Instagram; vai ao Facebook pelo compartilhamento automático); sem adesivo de enquete, o editor do computador não oferece",
+    "precisa": "Arte: posts/2027-01-10/story.jpg · Dono: Colocar o quiz no app",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-11",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "O vestido brilhou. Agora é com a gente",
+    "objetivo": "Vestidos",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-11/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-11",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "20 peças limpas e passadas: R$ 109,90",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-12",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "Botão caiu? Barra soltou? Agora a Clean resolve",
+    "objetivo": "Costura",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-12/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-12",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Como funciona: chama, a gente busca, você recebe limpo",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-13",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "A manta da sala também conta",
+    "objetivo": "Mantas, colchas e cobertores",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-13/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-13",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Antes e depois de um tênis higienizado",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": " · Dono: Mandar foto real de antes e depois de um tênis",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-14",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "40 peças limpas e passadas por R$ 169,90",
+    "objetivo": "Pacote Limpo e Passado",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-14/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-14",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Uniforme da empresa: orçamento no mesmo dia, (33) 98749-0985",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-15",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "A semana inteira de camisa pronta",
+    "objetivo": "Camisas",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-15/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-15",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Enquete: o que você mais adia, lavar, passar ou guardar?",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": " · Dono: Colocar a enquete no app",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-16",
+    "hora": "10:00",
+    "formato": "Reels",
+    "tema": "Um dia na rota da Clean por Valadares",
+    "objetivo": "Bastidor",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-16/ · dono grava o vídeo: Gravar vídeo da rota: vertical, 15 a 40 s",
+    "tipo": "reels"
+  },
+  {
+    "data": "2027-01-16",
+    "hora": "17:00",
+    "formato": "Story",
+    "tema": "Hoje é sábado: abertos até 11h",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-17",
+    "hora": "19:00",
+    "formato": "Carrossel",
+    "tema": "De quanto em quanto tempo você lava cada coisa?",
+    "objetivo": "Dica",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-17/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-17",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Pequenos reparos: mande a foto da peça",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-18",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "100 peças por mês, limpas e passadas",
+    "objetivo": "Plano mensal",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-18/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-18",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Sabão hipoalergênico e amaciante Downy",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-19",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "Equipe de uniforme limpo é cartão de visita",
+    "objetivo": "Empresas",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-19/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-19",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Toalha de mesa e guardanapo do almoço de domingo",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-20",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "Quando foi a última vez que você lavou o travesseiro?",
+    "objetivo": "Travesseiros e almofadas",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-20/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-20",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Seu terno volta no cabide, com capa da Clean",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-21",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "Seu negócio não pode parar por falta de toalha",
+    "objetivo": "Empresas",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-21/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-21",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "40 peças limpas e dobradas: R$ 109,90",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-22",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "O vestido do grande dia merece ser guardado limpo",
+    "objetivo": "Vestidos",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-22/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-22",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Você sabia? A Clean usa energia solar",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-23",
+    "hora": "10:00",
+    "formato": "Reels",
+    "tema": "Tem jeito certo de dobrar? Tem",
+    "objetivo": "Bastidor",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-23/ · dono grava o vídeo: Gravar vídeo da dobra e escolher outra avaliação",
+    "tipo": "reels"
+  },
+  {
+    "data": "2027-01-23",
+    "hora": "17:00",
+    "formato": "Story",
+    "tema": "O que dizem da Clean: avaliação real do Google",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-24",
+    "hora": "19:00",
+    "formato": "Carrossel",
+    "tema": "Volta às aulas: a lista da roupa",
+    "objetivo": "Dica",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-24/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-24",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Enquete: quem cuida do uniforme na sua casa?",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": " · Dono: Colocar a enquete no app",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-25",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "Uniforme limpo antes do primeiro sinal",
+    "objetivo": "Pacote Limpo e Dobrado",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-25/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-25",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "O tênis da escola está pronto? A Clean higieniza",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-26",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "Jaleco branco de verdade",
+    "objetivo": "Empresas",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-26/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-26",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Blazer limpo e no cabide: R$ 50",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-27",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "Você lava. A gente passa",
+    "objetivo": "Plano Passadoria",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-27/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-27",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Bastidor: roupa de cama sendo embalada com a logo da Clean",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-28",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "Lavou e o cheiro de treino ficou?",
+    "objetivo": "Roupa do dia a dia",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-28/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-28",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Serviço acima de R$ 100? Até 3x no cartão",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-29",
+    "hora": "19:00",
+    "formato": "Foto",
+    "tema": "Fevereiro sem pilha de roupa",
+    "objetivo": "Plano mensal",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-29/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-29",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Amanhã é feriado na cidade e a Clean abre das 7h às 11h",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": "",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-30",
+    "hora": "10:00",
+    "formato": "Foto",
+    "tema": "Parabéns, Valadares! 89 anos",
+    "objetivo": "Feriado",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-30/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-30",
+    "hora": "17:00",
+    "formato": "Story",
+    "tema": "Caixinha: qual é o seu lugar preferido em Valadares?",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": " · Dono: Colocar a caixinha no app",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-31",
+    "hora": "19:00",
+    "formato": "Carrossel",
+    "tema": "Tudo que a Clean lava, num post só",
+    "objetivo": "Todos os serviços",
+    "status": "Tema e legenda aprovados (28/12); falta a arte",
+    "precisa": "Legendas prontas em posts/2027-01-31/",
+    "tipo": "post"
+  },
+  {
+    "data": "2027-01-31",
+    "hora": "12:00",
+    "formato": "Story",
+    "tema": "Enquete: qual peça você manda primeiro em fevereiro?",
+    "objetivo": "Story",
+    "status": "Tema aprovado (28/12); falta a arte",
+    "precisa": " · Dono: Colocar a enquete no app",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-18",
+    "hora": "09:00",
+    "formato": "Story",
+    "tema": "Promo edredom R$ 10 OFF: preços",
+    "objetivo": "WhatsApp",
+    "status": "Opcional: publicar só se o dono confirmar",
+    "precisa": "Arte: anuncios/2027-01-promo-edredom/story-1-precos.png",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-20",
+    "hora": "09:00",
+    "formato": "Story",
+    "tema": "Promo edredom R$ 10 OFF: vídeo rápido",
+    "objetivo": "WhatsApp",
+    "status": "Opcional: publicar só se o dono confirmar",
+    "precisa": "Arte: anuncios/2027-01-promo-edredom/video-2-rapido.mp4",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-22",
+    "hora": "10:00",
+    "formato": "Story",
+    "tema": "Promo edredom R$ 10 OFF: últimos dias",
+    "objetivo": "WhatsApp",
+    "status": "Opcional: publicar só se o dono confirmar",
+    "precisa": "Arte: anuncios/2027-01-promo-edredom/feed-3-ultimos-dias.png",
+    "tipo": "story"
+  },
+  {
+    "data": "2027-01-24",
+    "hora": "09:00",
+    "formato": "Story",
+    "tema": "Promo edredom R$ 10 OFF: último dia",
+    "objetivo": "WhatsApp",
+    "status": "Opcional: publicar só se o dono confirmar",
+    "precisa": "Arte: anuncios/2027-01-promo-edredom/story-2-ultimo-dia.png",
+    "tipo": "story"
+  }
 ]
