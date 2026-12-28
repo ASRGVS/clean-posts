@@ -62,3 +62,17 @@
 ## Publicação pelo navegador do dono (desde 17/11/2026)
 - O Windsor.ai voltou ao plano Free e bloqueou o acesso. As publicações passam a ser feitas no Chrome do computador do dono (Claude in Chrome): Instagram e Facebook pelo Meta Business Suite (agendamento nativo), Google pelo Perfil da Empresa (sem agendamento; publicado logo após agendar o feed).
 - Horários flexíveis: o dono nem sempre está no computador. Se o horário sugerido ainda não passou, agenda; se já passou, publica na hora (ou no próximo horário livre até 21h, com 1h entre feed, post exclusivo e story).
+
+## Janeiro/2027 (regras do dono em 28/12/2026; valem sobre o que estiver diferente acima)
+- Calendário de 01 a 31/01/2027 APROVADO em 28/12: 1 post de feed (Instagram + Facebook) e 1 story por dia. Temas e legendas já aprovados; cada ARTE ainda vai para aprovação antes de publicar. Não há post exclusivo do Facebook em janeiro.
+- LOGO NOS PACOTES: toda imagem com pacote de peças ou edredom leva a logo oficial (marca/logo-cor.png) na etiqueta do pacote. Gerar a foto com etiqueta branca lisa e aplicar a logo por cima, na perspectiva.
+- A logo do topo não pode encostar no rosto ou no cabelo das pessoas.
+- Todo material aprovado também é salvo no Google Drive.
+- Promoção de edredom de 18 a 24/01/2027: Solteiro R$ 40, Casal R$ 50, Queen R$ 60, King R$ 70. Pillow Top NÃO entra. Material em anuncios/2027-01-promo-edredom/. Fora desse período, preço normal: R$ 50, 60, 70 e 80.
+- O brinde do plano mensal (higienização de 1 edredom) continua em janeiro.
+- Vestido de festa: valor só depois da avaliação, a partir de R$ 60. Vestido de noiva: sem preço no post.
+- Travesseiro sintético R$ 30, ou R$ 25 cada a partir de 2. Não lava pena ou pluma. Lençol R$ 15 e fronha R$ 2,50, limpos e passados.
+- A Clean faz pequenas costuras e reparos: divulgar sem preço e sem prazo.
+- Pacotes são para roupa do dia a dia: não incluem peças sociais nem mantas, colchas e cobertores.
+- 30/01 (sábado) é feriado municipal: aberto das 7h às 11h.
+- Avaliação de cliente só com texto real do Google, escolhido pelo dono. Nunca inventar.

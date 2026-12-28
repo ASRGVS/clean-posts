@@ -1019,5 +1019,665 @@
   "status": "Publicado (pedido do dono, 13/11); media id 18083991029719792",
   "precisa": "",
   "tipo": "story"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "10:00",
+  "formato": "Foto",
+  "tema": "Feliz 2027, Valadares!",
+  "objetivo": "Mensagem",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-01/feed1.jpg · Legendas prontas em posts/2027-01-01/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-01",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Obrigado por 2026. Amanhã abrimos das 7h às 11h",
+  "objetivo": "Story",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-01/story.jpg",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "10:00",
+  "formato": "Foto",
+  "tema": "A festa acabou. A louça é sua, a roupa é nossa",
+  "objetivo": "Cama, mesa e banho",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-02/feed1.jpg · Legendas prontas em posts/2027-01-02/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-02",
+  "hora": "17:00",
+  "formato": "Story",
+  "tema": "Horário de janeiro: segunda a sexta 7h às 17h, sábado 7h às 11h",
+  "objetivo": "Story",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-02/story.jpg",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-03",
+  "hora": "19:00",
+  "formato": "Carrossel",
+  "tema": "Voltou de viagem? 4 passos para a mala não virar bagunça",
+  "objetivo": "Dica",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-03/feed1.jpg, feed2.jpg, feed3.jpg · Legendas prontas em posts/2027-01-03/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-03",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Enquete: suas férias são na praia, na roça ou em casa?",
+  "objetivo": "Story",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-03/story.jpg · Dono: Colocar a enquete no app",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-04",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "30 peças limpas e dobradas por R$ 89,90",
+  "objetivo": "Pacote Limpo e Dobrado",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-04/feed1.jpg · Legendas prontas em posts/2027-01-04/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-04",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Bastidor: a roupa de cada cliente é lavada separada",
+  "objetivo": "Story",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-04/story.jpg",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-05",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "Verão é a melhor hora de cuidar do edredom",
+  "objetivo": "Edredom",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-05/feed1.jpg · Legendas prontas em posts/2027-01-05/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-05",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Travesseiro sintético: R$ 30, ou R$ 25 cada a partir de 2",
+  "objetivo": "Story",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-05/story.jpg",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-06",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "Terno pronto para a próxima ocasião",
+  "objetivo": "Ternos e blazers",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-06/feed1.jpg · Legendas prontas em posts/2027-01-06/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-06",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Plano mensal: assinou, ganhou a higienização de 1 edredom",
+  "objetivo": "Story",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-06/story.jpg",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-07",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "Seu tênis também tira férias",
+  "objetivo": "Tênis",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-07/feed1.jpg · Legendas prontas em posts/2027-01-07/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-07",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Camisa social lavada e passada no cabide: R$ 15",
+  "objetivo": "Story",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-07/story.jpg",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-08",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "Hóspede saindo, hóspede chegando",
+  "objetivo": "Empresas",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-08/feed1.jpg · Legendas prontas em posts/2027-01-08/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-08",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Lençol R$ 15 e fronha R$ 2,50, limpos e passados",
+  "objetivo": "Story",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-08/story.jpg",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-09",
+  "hora": "10:00",
+  "formato": "Foto",
+  "tema": "80 peças por mês por R$ 219,90",
+  "objetivo": "Plano mensal",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-09/feed1.jpg · Legendas prontas em posts/2027-01-09/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-09",
+  "hora": "17:00",
+  "formato": "Story",
+  "tema": "Convite para avaliar a Clean no Google",
+  "objetivo": "Story",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-09/story.jpg",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-10",
+  "hora": "19:00",
+  "formato": "Carrossel",
+  "tema": "Protetor solar, açaí e sorvete: o que fazer na hora",
+  "objetivo": "Dica",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-10/feed1.jpg, feed2.jpg, feed3.jpg · Legendas prontas em posts/2027-01-10/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-10",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Verdadeiro ou falso: água quente tira qualquer mancha? (Falso)",
+  "objetivo": "Story",
+  "status": "Arte enviada ao dono, aguardando aprovação",
+  "precisa": "Arte: posts/2027-01-10/story.jpg · Dono: Colocar o quiz no app",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-11",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "O vestido brilhou. Agora é com a gente",
+  "objetivo": "Vestidos",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-11/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-11",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "20 peças limpas e passadas: R$ 109,90",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-12",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "Botão caiu? Barra soltou? Agora a Clean resolve",
+  "objetivo": "Costura",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-12/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-12",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Como funciona: chama, a gente busca, você recebe limpo",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-13",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "A manta da sala também conta",
+  "objetivo": "Mantas, colchas e cobertores",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-13/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-13",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Antes e depois de um tênis higienizado",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": " · Dono: Mandar foto real de antes e depois de um tênis",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-14",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "40 peças limpas e passadas por R$ 169,90",
+  "objetivo": "Pacote Limpo e Passado",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-14/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-14",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Uniforme da empresa: orçamento no mesmo dia, (33) 98749-0985",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-15",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "A semana inteira de camisa pronta",
+  "objetivo": "Camisas",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-15/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-15",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Enquete: o que você mais adia, lavar, passar ou guardar?",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": " · Dono: Colocar a enquete no app",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-16",
+  "hora": "10:00",
+  "formato": "Reels",
+  "tema": "Um dia na rota da Clean por Valadares",
+  "objetivo": "Bastidor",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-16/ · dono grava o vídeo: Gravar vídeo da rota: vertical, 15 a 40 s",
+  "tipo": "reels"
+ },
+ {
+  "data": "2027-01-16",
+  "hora": "17:00",
+  "formato": "Story",
+  "tema": "Hoje é sábado: abertos até 11h",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-17",
+  "hora": "19:00",
+  "formato": "Carrossel",
+  "tema": "De quanto em quanto tempo você lava cada coisa?",
+  "objetivo": "Dica",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-17/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-17",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Pequenos reparos: mande a foto da peça",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-18",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "100 peças por mês, limpas e passadas",
+  "objetivo": "Plano mensal",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-18/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-18",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Sabão hipoalergênico e amaciante Downy",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-19",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "Equipe de uniforme limpo é cartão de visita",
+  "objetivo": "Empresas",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-19/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-19",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Toalha de mesa e guardanapo do almoço de domingo",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-20",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "Quando foi a última vez que você lavou o travesseiro?",
+  "objetivo": "Travesseiros e almofadas",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-20/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-20",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Seu terno volta no cabide, com capa da Clean",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-21",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "Seu negócio não pode parar por falta de toalha",
+  "objetivo": "Empresas",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-21/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-21",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "40 peças limpas e dobradas: R$ 109,90",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-22",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "O vestido do grande dia merece ser guardado limpo",
+  "objetivo": "Vestidos",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-22/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-22",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Você sabia? A Clean usa energia solar",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-23",
+  "hora": "10:00",
+  "formato": "Reels",
+  "tema": "Tem jeito certo de dobrar? Tem",
+  "objetivo": "Bastidor",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-23/ · dono grava o vídeo: Gravar vídeo da dobra e escolher outra avaliação",
+  "tipo": "reels"
+ },
+ {
+  "data": "2027-01-23",
+  "hora": "17:00",
+  "formato": "Story",
+  "tema": "O que dizem da Clean: avaliação real do Google",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-24",
+  "hora": "19:00",
+  "formato": "Carrossel",
+  "tema": "Volta às aulas: a lista da roupa",
+  "objetivo": "Dica",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-24/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-24",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Enquete: quem cuida do uniforme na sua casa?",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": " · Dono: Colocar a enquete no app",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-25",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "Uniforme limpo antes do primeiro sinal",
+  "objetivo": "Pacote Limpo e Dobrado",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-25/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-25",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "O tênis da escola está pronto? A Clean higieniza",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-26",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "Jaleco branco de verdade",
+  "objetivo": "Empresas",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-26/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-26",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Blazer limpo e no cabide: R$ 50",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-27",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "Você lava. A gente passa",
+  "objetivo": "Plano Passadoria",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-27/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-27",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Bastidor: roupa de cama sendo embalada com a logo da Clean",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-28",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "Lavou e o cheiro de treino ficou?",
+  "objetivo": "Roupa do dia a dia",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-28/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-28",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Serviço acima de R$ 100? Até 3x no cartão",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-29",
+  "hora": "19:00",
+  "formato": "Foto",
+  "tema": "Fevereiro sem pilha de roupa",
+  "objetivo": "Plano mensal",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-29/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-29",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Amanhã é feriado na cidade e a Clean abre das 7h às 11h",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": "",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-30",
+  "hora": "10:00",
+  "formato": "Foto",
+  "tema": "Parabéns, Valadares! 89 anos",
+  "objetivo": "Feriado",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-30/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-30",
+  "hora": "17:00",
+  "formato": "Story",
+  "tema": "Caixinha: qual é o seu lugar preferido em Valadares?",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": " · Dono: Colocar a caixinha no app",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-31",
+  "hora": "19:00",
+  "formato": "Carrossel",
+  "tema": "Tudo que a Clean lava, num post só",
+  "objetivo": "Todos os serviços",
+  "status": "Tema e legenda aprovados (28/12); falta a arte",
+  "precisa": "Legendas prontas em posts/2027-01-31/",
+  "tipo": "post"
+ },
+ {
+  "data": "2027-01-31",
+  "hora": "12:00",
+  "formato": "Story",
+  "tema": "Enquete: qual peça você manda primeiro em fevereiro?",
+  "objetivo": "Story",
+  "status": "Tema aprovado (28/12); falta a arte",
+  "precisa": " · Dono: Colocar a enquete no app",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-18",
+  "hora": "09:00",
+  "formato": "Story",
+  "tema": "Promo edredom R$ 10 OFF: preços",
+  "objetivo": "WhatsApp",
+  "status": "Opcional: publicar só se o dono confirmar",
+  "precisa": "Arte: anuncios/2027-01-promo-edredom/story-1-precos.png",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-20",
+  "hora": "09:00",
+  "formato": "Story",
+  "tema": "Promo edredom R$ 10 OFF: vídeo rápido",
+  "objetivo": "WhatsApp",
+  "status": "Opcional: publicar só se o dono confirmar",
+  "precisa": "Arte: anuncios/2027-01-promo-edredom/video-2-rapido.mp4",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-22",
+  "hora": "10:00",
+  "formato": "Story",
+  "tema": "Promo edredom R$ 10 OFF: últimos dias",
+  "objetivo": "WhatsApp",
+  "status": "Opcional: publicar só se o dono confirmar",
+  "precisa": "Arte: anuncios/2027-01-promo-edredom/feed-3-ultimos-dias.png",
+  "tipo": "story"
+ },
+ {
+  "data": "2027-01-24",
+  "hora": "09:00",
+  "formato": "Story",
+  "tema": "Promo edredom R$ 10 OFF: último dia",
+  "objetivo": "WhatsApp",
+  "status": "Opcional: publicar só se o dono confirmar",
+  "precisa": "Arte: anuncios/2027-01-promo-edredom/story-2-ultimo-dia.png",
+  "tipo": "story"
  }
 ]

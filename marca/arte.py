@@ -155,8 +155,8 @@ def render(photo, out, blocks, story=False, shift=0, fade_extra=0):
                 d.rounded_rectangle([x, y, x + cw, y + ch], radius=22, fill=WHITE)
                 cx = x + cw / 2
                 d.text((cx, y + ch * 0.22), nm, font=F('m', int(25 * sc)), fill=NAVY, anchor='mm')
-                strike(cx, y + ch * 0.47, de, F('r', int(23 * sc)), GRAY, 'mm')
-                d.text((cx, y + ch * 0.76), por, font=F('b', int(42 * sc)), fill=ORANGE, anchor='mm')
+                if de: strike(cx, y + ch * 0.47, de, F('r', int(23 * sc)), GRAY, 'mm')
+                d.text((cx, y + ch * (0.76 if de else 0.62)), por, font=F('b', int(42 * sc)), fill=ORANGE, anchor='mm')
         elif k == 'rows':
             for i, (l, r, hl) in enumerate(b[1]):
                 yy = y + i * 74 * sc; rh = 62 * sc
