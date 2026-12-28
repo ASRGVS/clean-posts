@@ -76,3 +76,5 @@
 - Pacotes são para roupa do dia a dia: não incluem peças sociais nem mantas, colchas e cobertores.
 - 30/01 (sábado) é feriado municipal: aberto das 7h às 11h.
 - Avaliação de cliente só com texto real do Google, escolhido pelo dono. Nunca inventar.
+- 28/12/2026: o dono APROVOU as artes e legendas de 01 a 10/01 e autorizou agendar tudo de uma vez (feed no Instagram + Facebook, stories no Instagram). Na próxima execução com o Chrome disponível, agendar todos os itens com status "falta agendar no Business Suite" sem pedir nova aprovação, conferindo antes no Organizador se já não existem. O navegador embutido não anexa imagens; usar o Claude in Chrome.
+- A API da Meta está bloqueada ("API access blocked") desde pelo menos 26/12/2026: não marcar itens com "api": "aprovado" enquanto o modo `verificar` do workflow falhar.
